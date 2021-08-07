@@ -1,5 +1,3 @@
-# FAQ
-
 ## What block variants will be in the mod?
 
 **The following main block sets will be given variants:**
