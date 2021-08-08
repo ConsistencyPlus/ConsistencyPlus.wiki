@@ -48,3 +48,5 @@ The best way to get in contact with us is through [our discord](https://discord.
 ## Will the blocks have CTM (Connected Texture Mapping) support?
 
 We have teamed up with Xokz, the creator of CTM Overhaul to create an addon that support Consistency+ blocks.  Curseforge is still approving the pack, so until then this sentence is a placeholder for the future link!
+
+We will likely look into supporting more CTM formats, as currently the Optifine format is the only one supported.
