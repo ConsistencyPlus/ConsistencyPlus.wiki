@@ -1,53 +1,10 @@
 ## What block variants will be in the mod?
 
-**The following main block sets will be given variants:**
-
-* Stone
-* Blackstone
-* End Stone
-* Purpur
-* Sandstone
-* Red Sandstone
-* Soul Sandstone (New to C+)
-* Quartz
-* Andesite
-* Diorite
-* Granite
-* Terracotta (All 17 colors)
-* Concrete (All 16 colors)
-* Nether Bricks/Netherrack
-* Red Nether Bricks/Crimson Wart
-* Blue Nether Bricks/Warped Wart (New to C+)
-* Prismarine
-* Dark Prismarine
-* Copper (potentially the other metals too, not final)
-* Calcite
-* Tuff
-* Deepslate
-* Dripstone
-* Obsidian
-* Crying Obsidian
-
-**The following variants will be added:**
-
-* Smooth*†
-* Cut*†
-* Tiles*†
-* Polished*†
-* Bricks*†
-* Pillars†
-* Corner Pillars† (New to C+, 6 sided pillar with top texture)
-* Chiseled†
-* Carved† (New to C+)
- 
-
-*: Will have slabs, stairs, and walls
-
-†: Will have mossy and cracked versions
+To see a full list of which block types and material types we cover, see [this page.](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Supported-Block-and-Material-Types)
 
 ## Will you be making a Forge/Bedrock/Older version (1.12/1.8) port?
 
-We have looked into making ports of the mod, but it remains uncertain if we will.  We would prefer to stay on Fabric (and possibly move to Quilt once it provides benefits that would help our mod), but may look into porting to other modloaders, older versions, or other versions of Minecraft.
+We have looked into making ports of the mod, but it remains uncertain if we will.  We would prefer to stay on Fabric (and move to Quilt once it provides benefits that would help our mod), but may look into porting to other modloaders, older versions, or other versions of Minecraft.  Our license would allow for anyone to make such a port, although we would prefer you ask us/get in touch first if you plan on doing so.
 
 ## Does Consistency+ support other mods?
 
@@ -61,15 +18,24 @@ One of our team members has developed a program that can generate blockstate fil
 
 To access the generator, visit [here](https://github.com/Deviouslrd/json-generator). This is a public program, and as such, use it as much as you want.
 
-## What else will we be adding?
+## What else will we be adding/Have you added?
 
-More Dyeable things, such as
+More Dyeable things, such as:
 
-* Dyed Ice
-* Dyed glowstone
+* Dyed Ice*
+* Dyed glowstone*
 * Dyed Tinted Glass
-* Soul Jack'O'Lanterns
+* Dyed redstone lamps
+
+Random one-off blocks and items, such as:
+
+* Soul Jack'O'Lanterns*
+* Storage blocks for things like charcoal, gunpowder, flint, etc
 * More random blocks we feel like adding as development continues
+* Copper Nuggets
+* Turtle Armor to go with the turtle helmet*
+
+*: Already added
 
 ## How many blocks are you going to add?
 
@@ -81,4 +47,4 @@ The best way to get in contact with us is through [our discord](https://discord.
 
 ## Will the blocks have CTM (Connected Texture Mapping) support?
 
-We do have plans for CTM support for certain block types, although we have ran into some issues in doing so. Optifine's CTM does not currently work on modded blocks, so we would have to use other connected texture mods to make this work.  We want to do it, but are running into difficulties implementing it.
+We have teamed up with Xokz, the creator of CTM Overhaul to create an addon that support Consistency+ blocks.  Curseforge is still approving the pack, so until then this sentence is a placeholder for the future link!
