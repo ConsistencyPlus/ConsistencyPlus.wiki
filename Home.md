@@ -3,7 +3,8 @@
 ### This hosts all the information you may need regarding Consistency+!
 
 
+[Frequently Asked Questions](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/FAQ)
 
-Supported Block/Material Types: [Link](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Supported-Block-and-Material-Types)
+[Crafting Guide](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Crafting-Guide)
 
-Frequently Asked Questions: [Link](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/FAQ)
+[Supported Material and Block Types](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Supported-Block-and-Material-Types)
