@@ -1,0 +1,78 @@
+# This page tracks Consistency+ Versions and what they added, so you can quickly check to see what was added when.  
+
+## Released Updates:
+
+### 0.1.0 - "The Beginning"
+- This was the first publicly released version of Consistency+
+- 105 blocks were added for materials such as Stone, Blackstone, End Stone, Purpur, and a few other misc categories
+- 0.1.0 released on January 15th 2021
+
+### 0.2.0 - "The Beginning but Better"## 
+- Brought the block count up to 350
+- Claimed that a "more detailed changelog would come in 0.2.1"
+- Tons of missing recipes that are supposed to come in 0.2.2
+- 0.2.1 does not exist lmfao
+- 0.2.0 was released February 19th 2021
+
+### 0.3.0 RC1 - "Let there be light (and Ice I suppose)"
+- Added gates for most blocks that have walls
+- Soul Sandstone
+- Siuol decided that dyed ice and dyed glowstone were going to be a thing right before we released, so I guess we have those now?
+- 0.3.0 RC1 was released April 21st 2021
+
+### 0.3.0 - "Gatecreepers"
+- More Gates
+- Finalized Soul Sandstone
+- Warped Wart now exists as a plant and can be obtained
+- Translations for Polish were added
+- Crafting recipes were added/redone and creative tabs were condensed
+- License was changed to LGPLv3
+- 0.3.1 was released May 3rd 2021
+
+### 0.3.1 - "Caves and Cliffs, except there are no caves or cliffs"
+- Updated to 1.17
+- You can no longer break blocks lmfao
+- 0.3.1 was released on June 10th 2021
+
+### 0.3.2 - "Pull the Lever!"
+- Blocks can be broken again
+- You can no longer open the game
+- 0.3.2 was released on June ??th 2021 
+
+### 0.3.3 - "Wrong lever!"
+- The game can be played again
+- Whoops
+- 0.3.3 was released on June 12th 2021
+
+### 0.4.0 RC1 - "_Casually adds another 1,100 blocks_"
+- Added most of the 1.17 block sets, such as Calcite, Dripstone, Deepslate, Tuff, etc
+- Added block sets for Obsidian, Crying obsidian, The 17 colors of Terracotta, and the 26 colors of Concrete 
+- Added Tiles, a new block type similar to Cut
+- Some textures were improved, and some blocks were deprecated due to inconsistent IDs
+- Grass slabs moment
+- 0.4.0 RC1 was released on July 11th 2021
+
+### 0.4.0 RC2 - "I bet you didn't even know this update existed"
+- So yeah, this was a thing.  It wasn't supposed to be, but it was.
+- 0.4.0 RC2 was released (and was quickly yeeted) as a GitHub Exclusive on July 23rd 2021
+
+### 0.4.0 - "World of Color 2 Electric Boogaloo"
+- Finalized stuff with all the new block sets
+- Updated a lot of textures to be less ugly
+- Added like 10 thousand recipes
+- Deprecated some more blocks we planned on phasing out
+- You can now make armor for all slots out of scutes. Yee-fuckin-haw
+- 0.4.0 was released on July 29th 2021
+
+### 0.4.0 - 1.16 backport
+- Its a backport of 0.4.0 to 1.16, but without the 1.17 blocks
+- Not really much else to talk about
+- Kris get the banana
+- 0.4.0 1.16 backport was released on July 30th
+
+### 0.4.1 RC1 - "1.2 Terabytes of anger"
+- So yeah adding thousands of recipes may not be the best for your game's health
+- ~7000 stonecutter recipes were removed with help from Jay's new Library, Stonecutter Recipe Tags
+- You can now cut things in the stonecutter back and forth, rather than only being able to cut certain blocks into other blocks
+- 0.4.1 RC1 is the final version that supports 1.16 due to this change
+- 0.4.1 RC1 was released on August 31st 2021
