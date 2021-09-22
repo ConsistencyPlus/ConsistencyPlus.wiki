@@ -8,3 +8,5 @@
 [Crafting Guide](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Crafting-Guide)
 
 [Supported Material and Block Types](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Supported-Block-and-Material-Types)
+
+[Version History and Changelogs](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Version-History)
