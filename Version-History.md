@@ -10,7 +10,7 @@
 ### 0.2.0 - "The Beginning but Better"
 - Brought the block count up to 350
 - Claimed that a "more detailed changelog would come in 0.2.1"
-- Tons of missing recipes that are supposed to come in 0.2.2
+- Tons of missing recipes that are supposed to come in 0.2.1
 - 0.2.1 does not exist lmfao
 - 0.2.0 was released February 19th 2021
 
