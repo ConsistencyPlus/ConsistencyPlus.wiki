@@ -7,7 +7,7 @@
 - 105 blocks were added for materials such as Stone, Blackstone, End Stone, Purpur, and a few other misc categories
 - 0.1.0 released on January 15th 2021
 
-### 0.2.0 - "The Beginning but Better"## 
+### 0.2.0 - "The Beginning but Better"
 - Brought the block count up to 350
 - Claimed that a "more detailed changelog would come in 0.2.1"
 - Tons of missing recipes that are supposed to come in 0.2.2
