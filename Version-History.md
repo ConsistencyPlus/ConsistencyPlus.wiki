@@ -76,3 +76,34 @@
 - You can now cut things in the stonecutter back and forth, rather than only being able to cut certain blocks into other blocks
 - 0.4.1 RC1 is the final version that supports 1.16 due to this change
 - 0.4.1 RC1 was released on August 31st 2021
+
+## Planned Updates:
+
+### 0.4.1 - "Behold, the optimizationinator!"
+- Finalize Stonecutter recipe tags
+- More texture improvements
+- Cobbled forms of more vanilla stones
+- Dyed tinted glass
+
+### 0.5.0 - "BlockBlockBlockBlockBlock"
+- Block sets for Glazed terracotta
+- Potentially a Kiln block similar to blast furnaces/smokers for glazing terracotta
+- Cracked Recipes will use blast furnaces
+- Block sets for all 8 types of Copper Blocks
+- Nether block sets, including netherrack, warped wart, crimson wart, and basalt
+- Random one-off blocks, such as bundled sugar cane, gunpowder/flint/charcoal blocks, carved melons, etc
+- More Path blocks - nylium, sand, red sand, soul sand/soil, gravel, etc
+- B L O C K S
+
+### 0.6.0 - "Environmental Impact"
+- Cracked/mossy versions of blocks for all sets
+- Any missing blocks
+- Will likely be our final major update before 1.0
+
+### 1.0 - "The Big Split"
+- Consistency+ will be split into modules; Core, Main, and Extras
+- Core will contain the code, template models, and all preliminary files for registering a new block
+- Main will contain the actual blocks and content
+- Extras will contain a subset of the blocks that we added just because we felt like it that are moreso out of the scope of C+
+- We plan on adding a config that lets you add or remove blocks, but this is just a concept at this state
+- We plan on introducing an addon/module system that allows other developers to support the C+ blocks, and vice versa.  
