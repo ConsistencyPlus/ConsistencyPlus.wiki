@@ -95,8 +95,11 @@
 - More Path blocks - nylium, sand, red sand, soul sand/soil, gravel, etc
 - B L O C K S
 
-### 0.6.0 - "Environmental Impact"
-- Cracked/mossy versions of blocks for all sets
+### 0.6.0 - "Untitled Block Update"
+- Cracked versions of blocks for all sets
+
+### 0.7.0 - "Eat the Moss?"
+- Mossy versions of blocks for all sets
 - Any missing blocks
 - Will likely be our final major update before 1.0
 
