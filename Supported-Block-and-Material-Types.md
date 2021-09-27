@@ -26,7 +26,7 @@
 * Obsidian
 * Crying Obsidian
 
-**The following block types are supported:**
+### **The following block types are supported:**
 * Smooth*†
 * Cut*†
 * Tiles*†
