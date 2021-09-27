@@ -1,5 +1,5 @@
 ## Consistency+ supports a large number of material types and block types.  
-**The following Material types are supported:**
+### **The following Material types are supported:**
 * Stone
 * Blackstone
 * End Stone
