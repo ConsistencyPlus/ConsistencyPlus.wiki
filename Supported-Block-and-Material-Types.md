@@ -43,16 +43,17 @@
 * Chiseled†
 * Carved† (New to C+, Chiseled but with mob designs rather than patterns/shapes)  
 
+*: Will have Slabs, Stairs, Walls, and Gates
+
+†: Will have Mossy/Cracked(Cobbled) Variants
+
+
 ### **The following block types will be supported in future updates:**
 * Buttons
 * Pressure Plates
 * Doors (Still under consideration)
 * Trapdoors (Still under consideration)
 * Fences (Still under consideration)
-
-*: Will have Slabs, Stairs, Walls, and Gates
-
-†: Will have Mossy/Cracked(Cobbled) Variants
 
 
 ### For a list of other additions that we have planned, check out the following pages:
