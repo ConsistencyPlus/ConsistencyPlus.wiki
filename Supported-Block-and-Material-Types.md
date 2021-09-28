@@ -13,18 +13,24 @@
 * Granite
 * Terracotta (All 17 colors)
 * Concrete (All 16 colors)
-* Nether Bricks/Netherrack
-* Red Nether Bricks/Crimson Wart
-* Blue Nether Bricks/Warped Wart (New to C+)
 * Prismarine
 * Dark Prismarine
-* Copper (potentially the other metals too, coming in 1.0.0)
 * Calcite
 * Tuff
 * Deepslate
 * Dripstone
 * Obsidian
 * Crying Obsidian
+
+### **The following material types will be supported in future updates:**
+* Glazed Terracotta (all 17 colors)
+* Nether Bricks/Netherrack
+* Red Nether Bricks/Crimson Wart
+* Blue Nether Bricks/Warped Wart (New to C+)
+* Basalt
+* Copper (all 4 oxidization stages + waxed versions)
+* Iron and Gold (Oxidizing decoration blocks similar to copper; likely but still under consideration)
+* Light Prismarine (Potential counter to Dark Prismarine, still under consideration)
 
 ### **The following block types are supported:**
 * Smooth*†
@@ -37,7 +43,19 @@
 * Chiseled†
 * Carved† (New to C+)  
 
+### **The following block types will be supported in future updates:**
+* Buttons
+* Pressure Plates
+* Doors (Still under consideration)
+* Trapdoors (Still under consideration)
+* Fences (Still under consideration)
+
 *: Will have Slabs, Stairs, Walls, and Gates
 
-†: Will have Mossy/Cracked Variants
+†: Will have Mossy/Cracked(Cobbled) Variants
+
+
+
+
+
 
