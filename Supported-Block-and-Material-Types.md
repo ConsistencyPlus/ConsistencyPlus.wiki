@@ -41,7 +41,7 @@
 * Pillars†
 * Corner Pillars† (New to C+, 6 sided pillar with top texture)
 * Chiseled†
-* Carved† (New to C+)  
+* Carved† (New to C+, Chiseled but with mob designs rather than patterns/shapes)  
 
 ### **The following block types will be supported in future updates:**
 * Buttons
