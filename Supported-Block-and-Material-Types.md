@@ -55,7 +55,10 @@
 †: Will have Mossy/Cracked(Cobbled) Variants
 
 
+### For a list of other additions that we have planned, check out the following pages:
 
+[Update Roadmap](https://github.com/orgs/ConsistencyPlus/projects/2)
 
+[Block Planning](https://github.com/orgs/ConsistencyPlus/projects/3)
 
-
+[Version History](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Version-History)
