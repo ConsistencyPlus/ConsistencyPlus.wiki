@@ -1,12 +1,19 @@
 ## Welcome to the Consistency+ wiki!
 
-### This hosts all the information you may need regarding Consistency+!
+This hosts all the information you may need regarding Consistency+!
 
 
-[Frequently Asked Questions](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/FAQ)
+### [Frequently Asked Questions](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/FAQ)
+Have a question about Consistency+?  Check the FAQ, as it may be one of the listed questions.
 
-[Crafting Guide](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Crafting-Guide)
 
-[Supported Material and Block Types](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Supported-Block-and-Material-Types)
+### [Crafting Guide](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Crafting-Guide)
+Have questions as to how our blocks are crafted? Check out this handy guide for images and explanations of all the major recipes.
 
-[Version History and Changelogs](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Version-History)
+
+### [Supported Material and Block Types](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Supported-Block-and-Material-Types)
+Want to see a more in-depth list of what block types and materials we support?  This list shows the current and upcoming plans for the block sets that are or will be part of Consistency+
+
+
+### [Version History and Changelogs](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Version-History)
+Want to know more about what different updates we've had, and our plans going forward?  This list shows all major and minor updates, when they released, and what was added.
