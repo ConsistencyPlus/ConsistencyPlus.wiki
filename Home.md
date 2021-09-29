@@ -7,7 +7,7 @@ This hosts all the information you may need regarding Consistency+!
 Have a question about Consistency+?  Check the FAQ, as it may be one of the listed questions.
 
 
-## [Common Issues and How to Solve Them](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Common-Issues-and-How-to-Solve-Them)
+### [Common Issues and How to Solve Them](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Common-Issues-and-How-to-Solve-Them)
 This list contains common issues you might be having, how to solve them, and more information about the problems.  Make sure to check this and our issue tracker before reporting bugs!
 
 
