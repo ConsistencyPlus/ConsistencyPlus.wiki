@@ -49,6 +49,8 @@ If you want to see a more in-depth list of what we have planned, check out [our 
 
 The best way to get in contact with us is through [our discord](https://discord.gg/VeNX7h8bAK).  This is how our team first gathered, and where we announce stuff/talk about the mod the most.  If you want to contribute, you can talk to us there, as we are always looking for people willing to help out, as this is a very ambitious project.
 
+Also read [Contributing.md](https://github.com/ConsistencyPlus/ConsistencyPlus/blob/master/CONTRIBUTING.md) for more information about the different ways you can contribute.
+
 ## Will the blocks have CTM (Connected Texture Mapping) support?
 
 We have teamed up with Xokz, the creator of CTM Overhaul to create an addon that support Consistency+ blocks.  You can find the pack on Curseforge [here](https://www.curseforge.com/minecraft/texture-packs/ctm-overhaul-consistency-edition)
