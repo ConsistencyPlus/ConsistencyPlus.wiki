@@ -6,7 +6,7 @@ Polished is crafted the same way as vanilla, using 4 of the base material block 
 ![Polished Recipe](https://i.imgur.com/LNUAfJM.png)
 
 ### Smooth
-Smooth blocks are created the same way as vanilla, by smelting them in a furnace.  This creates a 1:1 ratio for input to output, and also works on slabs, stairs, walls, and gates.  Smooth are one of the only variants *not* able to be created in a stonecutter.
+Smooth blocks are created the same way as vanilla, by smelting them in a furnace.  This creates a 1:1 ratio for input to output, and also works on slabs, stairs, walls, and gates.  Smooth are one of the only variants *not* able to be created in a stonecutter, although they can be cut into their other forms - slabs, stairs, walls, and gates - through the stonecutter.
 
 ![Smooth Recipe](https://i.imgur.com/PvIqTMn.png)
 
@@ -47,6 +47,9 @@ Carved blocks are created by putting 4 chiseled blocks into a 2x2 pattern, yield
 
 ***
 
+### Cobbled
+For the materials that are stone-like, mining the base block will now drop a cobbled form of that material.  Smelting the cobbled block in a furnace will restore it to the base block just like how cobblestone and cobbled deepslate work.  Cobbled blocks can be used in a stonecutter, but can only be cut into the other forms of that block, such as stairs, slabs, walls, and gates.
+
 ### Cracked/Mossy
 Nearly all Consistency+ blocks will have cracked and/or mossy variants by the time 1.0 releases.  The recipe for these currently remains the same as vanilla, although 1.0 will change cracked to use a blast furnace rather than a regular one.
 
@@ -55,5 +58,5 @@ Nearly all Consistency+ blocks will have cracked and/or mossy variants by the ti
 ### Gates
 Gates are a new block Consistency+ adds, which are basically a fence gate but for all materials.  This is crafted using walls and full blocks of the desired block, and gates can be crafted from nearly any block, regardless of what form it is in.
 
-![gate recipe](https://i.imgur.com/XTVLsn6.png)
+![gate recipe](https://i.imgur.com/UrNGR1s.png?1)
 
