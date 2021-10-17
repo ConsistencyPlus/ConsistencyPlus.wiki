@@ -22,7 +22,7 @@ Pillars are crafted using 2 polished blocks in a vertical line, giving back 2 pi
 ### Corner Pillars
 Corner Pillars are a new block type Consistency+ is adding sometime between 0.4 and 1.0 that acts as a 6 sided pillar block with the appearance of the top of the pillar.  It is crafted the same way 6 sided log blocks are.
 
-![corner pillar recipe](https://i.imgur.com/T1PcQyI.png)
+![corner pillar recipe](https://i.imgur.com/bBIoWVy.png)
 
 ### Cut
 Cut blocks are crafted using a 2x2 arrangement of bricks, with an output of 4.  This is different than the few vanilla blocks that have cut variants.
