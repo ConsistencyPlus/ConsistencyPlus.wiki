@@ -16,7 +16,7 @@ Solution: This is an issue with 0.4.0.  Make sure you are using at least 0.4.1rc
 More Information: 0.4.1 introduces a library made by one of our team members called Stonecutter Recipe Tags.  This allows us to take the ~7000 stonecutter recipe files present in 0.4.0 and bring the number down to about 100 files.
 
 ## Issue: Stonecutters are acting weird on servers, but work fine in singleplayer
-Solution: 0.4.1rc1 has an issue with stonecutter tags not working server-side, but we have a solution for this that is present in 0.4.1rc2 onward.
+Solution: 0.4.1rc1 has an issue with stonecutter tags not working server-side, so make sure you are using 0.4.1rc2 or onward.
 
 More Information: We still have no idea what caused this issue, but with some help we were able to create a workaround to fix the issue for versions after 0.4.1rc1.
 
@@ -26,6 +26,6 @@ Solution: This is another 0.4.0 issue that was fixed in 0.4.1 onward.  Generally
 More Information: Another bug where we don't really know why it was broken, but we were able to fix it by looking at the errors in the log.
 
 ## Issue: What are the "deprecated" blocks, and why do I have some in my inventory now?
-Solution: In 0.4.0 we refactored some of our older blocks to use item IDs that were more consistent to our current naming scheme/the vanilla names.  By doing so,we had to deprecate a lot of blocks with the old IDs.
+Solution: In 0.4.0 we refactored some of our older blocks to use item IDs that were more consistent to our current naming scheme/the vanilla names.  By doing so, we had to deprecate a lot of blocks with the old IDs.
 
-More Information: Don't worry - your blocks are not lost!  By placing and breaking the deprecated blocks, you can convert them to the new versions.  **Keep in mind that any PLACED deprecated blocks will need to be mined and placed again in order to convert them.  We will eventually remove the deprecated blocks from the code, meaning that any placed versions will be removed as well**
+More Information: Don't worry - your blocks are not lost!  By placing the deprecated blocks, you can convert them to the new versions.  Deprecated blocks that have already been placed should not need to be converted!
