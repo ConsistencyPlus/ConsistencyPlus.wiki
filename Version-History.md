@@ -77,22 +77,45 @@
 - 0.4.1 RC1 is the final version that supports 1.16 due to this change
 - 0.4.1 RC1 was released on August 31st 2021
 
+### 0.4.1 RC2 - "Its about time"
+- Fixes stonecutters not working in multiplayer unless you join a singleplayer world first
+- Added Cobbled Blocks for most vanilla stone-like blocks
+- Added Corner Pillars
+- Added Copper Nuggers
+- Added Netherite Horse Armor
+- Added Dyed tinted glass
+- Added Dyed bundles (command only, available in 16 colors)
+- Pineapples can now be cut from Pumpkins in stonecutters
+- 0.4.1 RC2 was released on October 16th 2021
+
+### 0.4.1 RC3 - "Cutteth Deepethslate"
+- Added Translations for all Non-American English variants (AU, CA, GB, and NZ)
+- Fixed broken translations for deprecated blocks, and added [Place to Fix] in their names
+- Added Translations for Upside Down and Shakespearean English
+- Updated most Non-English translations for 0.4.1
+- Removed recipes for unfinished nether block sets
+- Removed the ability for smooth blocks to be created in stonecutters
+- Smooth and Cobbled blocks have their own stonecutting tags, allowing them to be transformed into slabs/stairs/walls/gates this way
+- Cobbled blocks now have crafting table recipes
+- 0.4.1 RC3 was released on October 17th 2021
+
 ## Planned Updates:
 
 ### 0.4.1 - "Behold, the optimizationinator!"
-- Finalize Stonecutter recipe tags
+- Finalize Stonecutter recipe tags for existing blocks
 - More texture improvements
-- Cobbled forms of more vanilla stones
-- Dyed tinted glass
+- Add missing recipes for creating dyeable blocks out of blank/white variants
 
 ### 0.5.0 - "BlockBlockBlockBlockBlock"
 - Block sets for Glazed terracotta
 - Potentially a Kiln block similar to blast furnaces/smokers for glazing terracotta
 - Cracked Recipes will use blast furnaces
 - Block sets for all 8 types of Copper Blocks
+- Block sets for iron and gold that undergo a transition similar to copper
 - Nether block sets, including netherrack, warped wart, crimson wart, and basalt
 - Random one-off blocks, such as bundled sugar cane, gunpowder/flint/charcoal blocks, carved melons, etc
 - More Path blocks - nylium, sand, red sand, soul sand/soil, gravel, etc
+- More Slab/stair/wall/gate sets for environment blocks - rooted dirt, coarse dirt, podzol, etc
 - B L O C K S
 
 ### 0.6.0 - "Untitled Block Update"
