@@ -46,13 +46,13 @@
 
 ### 0.4.0 RC1 - "_Casually adds another 1,100 blocks_"
 - Added most of the 1.17 block sets, such as Calcite, Dripstone, Deepslate, Tuff, etc
-- Added block sets for Obsidian, Crying obsidian, The 17 colors of Terracotta, and the 26 colors of Concrete 
+- Added block sets for Obsidian, Crying obsidian, The 17 colors of Terracotta, and the 16 colors of Concrete 
 - Added Tiles, a new block type similar to Cut
 - Some textures were improved, and some blocks were deprecated due to inconsistent IDs
 - Grass slabs moment
 - 0.4.0 RC1 was released on July 11th 2021
 
-### 0.4.0 RC2 - "I bet you didn't even know this update existed"
+### 0.4.0 RC2 - "I bet you didn't even know this one existed"
 - So yeah, this was a thing.  It wasn't supposed to be, but it was.
 - 0.4.0 RC2 was released (and was quickly yeeted) as a GitHub Exclusive on July 23rd 2021
 
