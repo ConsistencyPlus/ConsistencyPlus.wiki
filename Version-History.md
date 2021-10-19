@@ -74,7 +74,7 @@
 - So yeah adding thousands of recipes may not be the best for your game's health
 - ~7000 stonecutter recipes were removed with help from Jay's new Library, Stonecutter Recipe Tags
 - You can now cut things in the stonecutter back and forth, rather than only being able to cut certain blocks into other blocks
-- 0.4.1 RC1 is the final version that supports 1.16 due to this change
+- 0.4.0 is the final version that supports 1.16 due to this change
 - 0.4.1 RC1 was released on August 31st 2021
 
 ### 0.4.1 RC2 - "Its about time"
