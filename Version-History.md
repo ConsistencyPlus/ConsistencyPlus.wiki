@@ -21,13 +21,14 @@
 - 0.3.0 RC1 was released April 21st 2021
 
 ### 0.3.0 - "Gatecreepers"
+- Everything from above release candidate
 - More Gates
 - Finalized Soul Sandstone
 - Warped Wart now exists as a plant and can be obtained
 - Translations for Polish were added
 - Crafting recipes were added/redone and creative tabs were condensed
 - License was changed to LGPLv3
-- 0.3.1 was released May 3rd 2021
+- 0.3.0 was released May 3rd 2021
 
 ### 0.3.1 - "Caves and Cliffs, except there are no caves or cliffs"
 - Updated to 1.17
@@ -57,6 +58,7 @@
 - 0.4.0 RC2 was released (and was quickly yeeted) as a GitHub Exclusive on July 23rd 2021
 
 ### 0.4.0 - "World of Color 2 Electric Boogaloo"
+- Everything from above release candidates
 - Finalized stuff with all the new block sets
 - Updated a lot of textures to be less ugly
 - Added like 10 thousand recipes
@@ -99,12 +101,15 @@
 - Cobbled blocks now have crafting table recipes
 - 0.4.1 RC3 was released on October 17th 2021
 
-## Planned Updates:
-
-### 0.4.1 - "Behold, the optimizationinator!"
+### 0.4.1 - "Behold, the Optimizationinator!"
+- Everything from above release candidates
 - Finalize Stonecutter recipe tags for existing blocks
 - More texture improvements
 - Add missing recipes for creating dyeable blocks out of blank/white variants
+- Fixed glowstone slabs and stairs blocking their own light
+- 0.4.1 was released on October 31st 2021.  Happy Halloween!
+
+## Planned Updates:
 
 ### 0.5.0 - "BlockBlockBlockBlockBlock"
 - Block sets for Glazed terracotta
