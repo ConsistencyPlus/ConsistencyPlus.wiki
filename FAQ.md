@@ -3,8 +3,7 @@
 To see a full list of which block types and material types we cover, see [this page.](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Supported-Block-and-Material-Types)
 
 ## Will you be making a Forge/Bedrock/Older version (1.12/1.8) port?
-
-We have looked into making ports of the mod, but it remains uncertain if we will.  We would prefer to stay on Fabric (and move to Quilt once it provides benefits that would help our mod), but may look into porting to other modloaders, older versions, or other versions of Minecraft. Our license would allow for anyone to make such a port, although we would prefer you ask us/get in touch first if you plan on doing so.  
+😉
 
 Right now the main problem with porting is the amount of content and files, paired up with the libraries we use.  The sheer amount of files in the mod is already well over 10,000, and hit 20k at one point before we optimized it using [Jay's Stonecutter Recipe Tag library](https://github.com/TropheusJ/stonecutter-recipe-tags).  
 
