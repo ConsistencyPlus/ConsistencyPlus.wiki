@@ -2,10 +2,12 @@
 
 To see a full list of which block types and material types we cover, see [this page.](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Supported-Block-and-Material-Types)
 
-## Will you be making a Forge/Bedrock/Older version (1.12/1.8) port?
+## What versions are supported? Will you be making a Forge/Bedrock/Older version (1.12/1.8) port?
 😉
 
-Right now the main problem with porting is the amount of content and files, paired up with the libraries we use.  The sheer amount of files in the mod is already well over 10,000, and hit 20k at one point before we optimized it using [Jay's Stonecutter Recipe Tag library](https://github.com/TropheusJ/stonecutter-recipe-tags).  
+As of version 0.4.1, only Fabric 1.17.1 and 1.18 snapshots are supported. However, with 0.4.2, we are planning to support Fabric and Forge for 1.16.2-5, 1.17.1, and 1.18 snapshots simultaneously.
+
+As for other ports, the main issue lies in the sheer number of blocks that we add. Chances are that older Forge support is possible, but we aren't sure if it's worthwhile to do so. Legacy Fabric would be easier, but the worthwhileness of that port is even more dubious. As for Bedrock, that would require so many changes that it's likely not happening.
 
 ## Does Consistency+ support other mods?
 
