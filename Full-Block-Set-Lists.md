@@ -1,0 +1,523 @@
+# This Page contains lists of all blocks of each material set, and whether or not they are Vanilla or C+.
+
+**Note 1: Slabs, stairs, walls, and gates will not be a part of this list.  You can assume that any block that isn't Chiseled, Carved, or a Pillar/Corner Pillar will have these forms.**
+
+**Note 2: Many vanilla blocks are renamed in the language files to better fit their textures, and to not conflict with C+ block names.  Blocks where this is the case will have notes in parenthesis telling what their vanilla name is.**
+
+**Note 3: Cracked and Mossy variants are not listed here.  By the time we finish 1.0, nearly every block listed will have a mossy and cracked variant. Cobbled forms of stone-like materials counts as the cracked form of the base block.**
+
+**Note 4: This page contains many blocks that haven't been added yet, but are planned.**
+
+## Stone-Type Materials
+
+### Stone
+
+Vanilla Stone Blocks:
+* Stone
+* Cobblestone
+* Smooth Stone
+* Stone Bricks
+* Chiseled Stone ("Chiseled Stone Bricks" in Vanilla)
+
+Consistency+ Stone Blocks:
+* Polished Stone
+* Cut Stone
+* Stone Tiles
+* Stone Pillar
+* Stone Corner Pillar
+* Carved Stone
+
+### Deepslate
+
+Vanilla Deepslate Blocks:
+* Deepslate
+* Cobbled Deepslate
+* Polished Deepslate
+* Deepslate Bricks
+* Deepslate Tiles
+* Chiseled Deepslate
+
+Consistency+ Deepslate Blocks:
+* Smooth Deepslate
+* Cut Deepslate
+* Deepslate Pillar
+* Deepslate Corner Pillar
+* Carved Deepslate
+
+### Blackstone
+
+Vanilla Blackstone Blocks:
+* Blackstone
+* Polished Blackstone
+* Blackstone Bricks ("Polished Blackstone Bricks" in Vanilla)
+* Carved Blackstone ("Chiseled Polished Blackstone" in Vanilla)
+
+Consistency+ Blackstone Blocks:
+* Cobbled Blackstone
+* Smooth Blackstone
+* Cut Blackstone
+* Blackstone Tiles
+* Chiseled Blackstone
+* Blackstone Pillar
+* Blackstone Corner Pillar
+
+### Andesite
+
+Vanilla Andesite Blocks:
+* Andesite
+* Polished Andesite
+
+Consistency+ Andesite Blocks:
+* Cobbled Andesite
+* Smooth Andesite
+* Andesite Bricks
+* Cut Andesite
+* Andesite Tiles
+* Andesite Pillar
+* Andesite Corner Pillar
+* Chiseled Andesite
+* Carved Andesite
+
+### Diorite
+
+Vanilla Diorite Blocks:
+* Diorite
+* Polished Diorite
+
+Consistency+ Diorite Blocks:
+* Cobbled Diorite
+* Smooth Diorite
+* Diorite Bricks
+* Cut Diorite
+* Diorite Tiles
+* Diorite Pillar
+* Diorite Corner Pillar
+* Chiseled Diorite
+* Carved Diorite
+
+### Granite
+
+Vanilla Granite Blocks:
+* Granite
+* Polished Granite
+
+Consistency+ Granite Blocks:
+* Cobbled Granite
+* Smooth Granite
+* Granite Bricks
+* Cut Granite
+* Granite Tiles
+* Granite Pillar
+* Granite Corner Pillar
+* Chiseled Granite
+* Carved Granite
+
+### Tuff
+
+Vanilla Tuff Blocks:
+* Tuff
+
+Consistency+ Tuff Blocks:
+* Cobbled Tuff
+* Polished Tuff
+* Smooth Tuff
+* Tuff Bricks
+* Cut Tuff
+* Tuff Tiles
+* Tuff Pillar
+* Tuff Corner Pillar
+* Chiseled Tuff
+* Carved Tuff
+
+### Calcite
+
+Vanilla Calcite Blocks:
+* Calcite
+
+Consistency+ Calcite Blocks:
+* Cobbled Calcite
+* Polished Calcite
+* Smooth Calcite
+* Calcite Bricks
+* Cut Calcite
+* Calcite Tiles
+* Calcite Pillar
+* Calcite Corner Pillar
+* Chiseled Calcite
+* Carved Calcite
+
+### Dripstone
+
+Vanilla Dripstone Blocks:
+* Dripstone
+
+Consistency+ Dripstone Blocks:
+* Cobbled Dripstone
+* Polished Dripstone
+* Smooth Dripstone
+* Dripstone Bricks
+* Cut Dripstone
+* Dripstone Tiles
+* Dripstone Pillar
+* Dripstone Corner Pillar
+* Chiseled Dripstone
+* Carved Dripstone
+
+### End Stone
+
+Vanilla End Stone Blocks:
+* End Stone
+* End Stone Bricks
+
+Consistency+ End Stone Blocks:
+* Cobbled End Stone
+* Polished End Stone
+* Smooth End Stone
+* Cut End Stone
+* End Stone Tiles
+* End Stone Pillar
+* End Stone Corner Pillar
+* Chiseled End Stone
+* Carved End Stone
+
+## Sandstones
+
+### Sandstone
+
+Vanilla Sandstone Blocks:
+* Sandstone
+* Smooth Sandstone
+* Cut Sandstone
+* Carved Sandstone ("Chiseled Sandstone" in Vanilla)
+
+Consistency+ Sandstone Blocks:
+* Cobbled Sandstone
+* Polished Sandstone
+* Sandstone Bricks
+* Sandstone Tiles
+* Sandstone Pillar
+* Sandstone Corner Pillar
+* Chiseled Sandstone
+
+### Red Sandstone
+
+Vanilla Red Sandstone Blocks:
+* Red Sandstone
+* Smooth Red Sandstone
+* Cut Red Sandstone
+* Carved Red Sandstone ("Chiseled Red Sandstone" in Vanilla)
+
+Consistency+ Red Sandstone Blocks:
+* Cobbled Red Sandstone
+* Polished Red Sandstone
+* Red Sandstone Bricks
+* Red Sandstone Tiles
+* Red Sandstone Pillar
+* Red Sandstone Corner Pillar
+* Chiseled Red Sandstone
+
+### Soul Sandstone
+Vanilla Soul Sandstone Blocks:
+
+
+Consistency+ Soul Sandstone Blocks:
+* Soul Sandstone
+* Cobbled Soul Sandstone
+* Polished Soul Sandstone
+* Smooth Soul Sandstone
+* Soul Sandstone Bricks
+* Cut Soul Sandstone
+* Soul Sandstone Tiles
+* Soul Sandstone Pillar
+* Soul Sandstone Corner Pillar
+* Chiseled Soul Sandstone
+* Carved Soul Sandstone
+
+
+## Dyeables
+**Note 5: Any concrete, terracotta, glass, or tinted glass based blocks will have all 17 (16 for concrete) colors.**
+
+### Terracotta
+
+Vanilla Terracotta Blocks:
+* Terracotta
+* Terracotta Bricks ("Bricks" in Vanilla)
+
+Consistency+ Terracotta Blocks:
+* Cobbled Terracotta
+* Polished Terracotta
+* Smooth Terracotta
+* Cut Terracotta
+* Terracotta Tiles
+* Terracotta Pillar
+* Terracotta Corner Pillar
+* Chiseled Terracotta
+* Carved Terracotta
+
+### Glazed Terracotta
+
+Vanilla Glazed Terracotta Blocks:
+* Glazed Terracotta
+
+Consistency+ Glazed Terracotta Blocks:
+* Polished Glazed Terracotta
+* Smooth Glazed Terracotta
+* Glazed Terracotta Bricks
+* Cut Glazed Terracotta
+* Glazed Terracotta Tiles
+* Glazed Terracotta Pillar
+* Glazed Terracotta Corner Pillar
+* Chiseled Glazed Terracotta
+* Carved Glazed Terracotta
+
+### Concrete
+
+Vanilla Concrete Blocks:
+* Concrete
+
+Consistency+ Concrete Blocks:
+* Polished Concrete
+* Smooth Concrete
+* Concrete Bricks
+* Cut Concrete
+* Concrete Tiles
+* Concrete Pillar
+* Concrete Corner Pillar
+* Chiseled Concrete
+* Carved Concrete
+
+### Glass
+
+Vanilla Glass Blocks:
+* Glass
+
+Consistency+ Glass Blocks:
+* Polished Glass
+* Smooth Glass
+* Glass Bricks
+* Cut Glass
+* Glass Tiles
+* Glass Pillar
+* Glass Corner Pillar
+* Chiseled Glass
+* Carved Glass
+
+### Glass
+
+Vanilla Tinted Glass Blocks:
+* Tinted Glass
+
+Consistency+ Tinted Glass Blocks:
+* Polished Tinted Glass
+* Smooth Tinted Glass
+* Tinted Glass Bricks
+* Cut Tinted Glass
+* Tinted Glass Tiles
+* Tinted Glass Pillar
+* Tinted Glass Corner Pillar
+* Chiseled Tinted Glass
+* Carved Tinted Glass
+
+## Metals
+**Note 6: Metals can be assumed to have 4 oxidization stages, as well as a waxed form for every block.  Copper will be given a single non-oxidizing block that powers beacons to match vanilla iron and gold.**
+
+### Copper
+
+Vanilla Copper Blocks:
+* Copper
+* Copper Tiles ("Cut Copper" in Vanilla)
+
+Consistency+ Copper Blocks:
+* Polished Copper
+* Smooth Copper
+* Copper Bricks
+* Cut Copper
+* Copper Pillar
+* Copper Corner Pillar
+* Chiseled Copper
+* Carved Copper
+
+### Iron
+
+Vanilla Iron Blocks:
+
+Consistency+ Iron Blocks:
+* Iron
+* Polished Iron
+* Smooth Iron
+* Iron Bricks
+* Cut Iron
+* Iron Tiles
+* Iron Pillar
+* Iron Corner Pillar
+* Chiseled Iron
+* Carved Iron
+
+### Gold
+
+Vanilla Gold Blocks:
+
+Consistency+ Gold Blocks:
+* Gold
+* Polished Gold
+* Smooth Gold
+* Gold Bricks
+* Cut Gold
+* Gold Tiles
+* Gold Pillar
+* Gold Corner Pillar
+* Chiseled Gold
+* Carved Gold
+
+## Misc Nether Materials
+
+### Netherrack
+
+Vanilla Netherrack Blocks:
+* Netherrack
+* Netherrack Bricks ("Nether Bricks" in Vanilla)
+* Carved Netherrack ("Chiseled Nether Bricks" in Vanilla)
+
+Consistency+ Netherrack Blocks:
+* Cobbled Netherrack
+* Polished Netherrack
+* Smooth Netherrack
+* Cut Netherrack
+* Netherrack Tiles
+* Netherrack Pillar
+* Netherrack Corner Pillar
+* Chiseled Netherrack
+
+### Crimson Wart
+
+Vanilla Crimson Wart Blocks:
+* Crimson Wart
+* Crimson Wart Bricks ("Red Nether Bricks" in Vanilla)
+
+Consistency+ Crimson Wart Blocks:
+* Cobbled Crimson Wart
+* Polished Crimson Wart
+* Smooth Crimson Wart
+* Cut Crimson Wart
+* Crimson Wart Tiles
+* Crimson Wart Pillar
+* Crimson Wart Corner Pillar
+* Chiseled Crimson Wart
+* Carved Crimson Wart
+
+### Warped Wart
+
+Vanilla Warped Wart Blocks:
+* Warped Wart
+
+Consistency+ Warped Wart Blocks:
+* Cobbled Warped Wart
+* Polished Warped Wart
+* Smooth Warped Wart
+* Warped Wart Bricks
+* Cut Warped Wart
+* Warped Wart Tiles
+* Warped Wart Pillar
+* Warped Wart Corner Pillar
+* Chiseled Warped Wart
+* Carved Warped Wart
+
+### Basalt
+
+Vanilla Basalt Blocks:
+* Basalt
+* Smooth Basalt
+* Basalt Pillar ("Polished Basalt" in Vanilla)
+
+Consistency+ Basalt Blocks:
+* Cobbled Basalt
+* Polished Basalt
+* Basalt Bricks
+* Cut Basalt
+* Basalt Tiles
+* Basalt Corner Pillar
+* Chiseled Basalt
+* Carved Basalt
+
+## Misc Other Materials
+
+### Obsidian
+**Note 7: the "Cracked" form of all obsidian blocks is the Crying Obsidian variant. Obsidian blocks are also immovable by pistons, and Crying Obsidian Blocks emit light to match the vanilla block.**
+
+Vanilla Obsidian Blocks:
+* Obsidian
+
+Consistency+ Obsidian Blocks
+* Polished Obsidian
+* Smooth Obsidian
+* Obsidian Bricks
+* Cut Obsidian
+* Obsidian Tiles
+* Obsidian Pillar
+* Obsidian Corner Pillar
+* Chiseled Obsidian
+* Carved Obsidian
+
+### Prismarine
+
+Vanilla Prismarine Blocks:
+* Prismarine
+* Prismarine Bricks
+
+Consistency+ Prismarine Blocks
+* Polished Prismarine
+* Smooth Prismarine
+* Cut Prismarine
+* Prismarine Tiles
+* Prismarine Pillar
+* Prismarine Corner Pillar
+* Chiseled Prismarine
+* Carved Prismarine
+
+### Dark Prismarine
+
+Vanilla Dark Prismarine Blocks:
+* Dark Prismarine
+
+Consistency+ Dark Prismarine Blocks:
+* Polished Dark Prismarine
+* Smooth Dark Prismarine
+* Dark Prismarine Bricks
+* Cut Dark Prismarine
+* Dark Prismarine Tiles
+* Dark Prismarine Pillar
+* Dark Prismarine Corner Pillar
+* Chiseled Dark Prismarine
+* Carved Dark Prismarine
+
+### Quartz
+
+Vanilla Quartz Blocks:
+* Quartz
+* Smooth Quartz
+* Quartz Bricks
+* Quartz Pillar
+* Chiseled Quartz
+
+Consistency+ Quartz Blocks:
+* Polished Quartz
+* Cut Quartz
+* Quartz Tiles
+* Quartz Corner Pillar
+* Carved Quartz
+
+### Purpur
+
+Vanilla Purpur Blocks:
+* Purpur Tiles ("Purpur Block" in Vanilla)
+* Purpur Pillar
+
+Consistency+ Purpur Blocks
+* Purpur
+* Polished Purpur
+* Smooth Purpur
+* Purpur Bricks
+* Cut Purpur
+* Purpur Corner Pillar
+* Chiseled Purpur
+* Carved Purpur
