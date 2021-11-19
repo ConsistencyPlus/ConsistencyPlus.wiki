@@ -15,10 +15,10 @@ This list contains common issues you might be having, how to solve them, and mor
 Have questions as to how our blocks are crafted? Check out this handy guide for images and explanations of all the major recipes.
 
 
-### [Material and Block Types](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Supported-Block-and-Material-Types)
+### [Material and Block Types](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-and-Block-Types)
 Want to see a list of what block types and materials we support?  This list shows the current and upcoming plans for the block sets that are or will be part of Consistency+
 
-### [Material Set Lists](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Full-Block-Set-Lists/_edit)
+### [Material Set Lists](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists)
 This page has a more in depth look into which blocks we add to each set, including the vanilla blocks that already exist for that set.  Also contains set lists for upcoming additions.
 
 ### [Version History and Changelogs](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Version-History)
