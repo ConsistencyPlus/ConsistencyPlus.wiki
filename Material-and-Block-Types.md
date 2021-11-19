@@ -56,7 +56,9 @@
 * Fences (Still under consideration)
 
 
-### For a list of other additions that we have planned, check out the following pages:
+### For a more detailed list of our blocks, and lists of other additions that we have planned, check out the following pages:
+
+[Material Set Lists](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists)
 
 [Update Roadmap](https://github.com/orgs/ConsistencyPlus/projects/2)
 
