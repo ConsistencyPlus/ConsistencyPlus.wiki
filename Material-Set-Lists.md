@@ -302,7 +302,7 @@ Consistency+ Glass Blocks:
 * Chiseled Glass
 * Carved Glass
 
-### Glass
+### Tinted Glass
 
 Vanilla Tinted Glass Blocks:
 * Tinted Glass
