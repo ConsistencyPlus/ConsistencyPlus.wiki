@@ -47,7 +47,7 @@
 
 *: Will have Slabs, Stairs, Walls, and [Gates](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Crafting-Guide#gates)
 
-†: Will have [Mossy/Cracked](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Crafting-Guide#crackedmossy) (Cobbled = Cracked base form of stone-like materials) Variants
+†: Will have [Mossy/Cracked](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Crafting-Guide#crackedmossy) ([Cobbled](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Crafting-Guide#cobbled) = Cracked base form of stone-like materials) Variants
 
 
 ### **The following block types will be supported in future updates:**
