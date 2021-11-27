@@ -109,6 +109,14 @@
 - Fixed glowstone slabs and stairs blocking their own light
 - 0.4.1 was released on October 31st 2021.  Happy Halloween!
 
+### 0.4.2 RC1 - "You get a port! You get a port! Yooouuuuu get a poorrtttt!"
+- 0.4.2 supports 1.16, 1.17, and 1.18 snapshots (Fabric) and 1.16/1.17 (Forge)
+- Added Nubert Minecarts 
+- Fixed Wigged Nubert Not dropping anything
+- Polished Glazed Terracotta is partially implemented, although won't be finished until 0.5
+- Fixed a log error with the WAILA/WTHIT plugin
+- Other minor fixes
+
 ## Planned Updates:
 
 ### 0.5.0 - "BlockBlockBlockBlockBlock"
