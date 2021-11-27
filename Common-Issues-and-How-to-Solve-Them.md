@@ -29,3 +29,6 @@ More Information: Another bug where we don't really know why it was broken, but 
 Solution: In 0.4.0 we refactored some of our older blocks to use item IDs that were more consistent to our current naming scheme/the vanilla names.  By doing so, we had to deprecate a lot of blocks with the old IDs.
 
 More Information: Don't worry - your blocks are not lost!  By placing the deprecated blocks, you can convert them to the new versions.  Deprecated blocks that have already been placed should not need to be converted!  We will be completely removing all of the deprecated blocks at some point, so make sure you've used them by then.  We'll let users know well in advance before we remove them, though.
+
+## Issue: Why aren't Consistency+ blocks craftable in the stonecutter anymore?
+Solution: If you're using Forge, you likely forgot to install Stonecutter Recipe Tags.  On Fabric, SCRT is included by default, but needs to be installed manually on Forge.
