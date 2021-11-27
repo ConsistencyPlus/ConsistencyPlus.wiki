@@ -32,3 +32,5 @@ More Information: Don't worry - your blocks are not lost!  By placing the deprec
 
 ## Issue: Why aren't Consistency+ blocks craftable in the stonecutter anymore?
 Solution: If you're using Forge, you likely forgot to install Stonecutter Recipe Tags.  On Fabric, SCRT is included by default, but needs to be installed manually on Forge.
+
+More Information: 0.4.2 now uses Architectury to support Forge and Fabric using shared code and assets, but they are both different enough to cause problems.  One of these is not being able to include SCRT in the mod by default on Forge, meaning that Forge users have to manually download and add it to their mods folder.
