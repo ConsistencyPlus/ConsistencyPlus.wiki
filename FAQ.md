@@ -4,7 +4,7 @@ To see a full list of which block types and material types we cover, see [this p
 
 ## What versions are supported? Will you be making a Forge/Bedrock/Older version (1.12/1.8) port?
 
-As of version 0.4.1, only Fabric 1.17 and 1.18 snapshots are supported. However, with 0.4.2, we are planning to support Fabric and Forge for 1.16.x, 1.17.x, and 1.18.x snapshots simultaneously.
+As of 0.4.2 Release Candidate 1, Forge and Fabric/Quilt 1.16.5+ are supported.  
 
 As for other ports, the main issue lies in the sheer number of blocks that we add. Chances are that older Forge support is possible, but we aren't sure if it's worth doing so. Legacy Fabric would be easier, but whether or not the port is worth the effort is questionable. As for Bedrock, that would require so many changes that it's likely not happening.  Ports to other modloaders are not planned, and as just as unlikely
 
@@ -16,28 +16,10 @@ Our plan is for our addon system (coming sometime around 1.0) to allow mod devel
 
 ## How do you guys add so much?
 
-One of our team members has developed a program that can generate blockstate files, block/item models, loot tables, recipes, and more at the press of a button. This substantially speeds up development of the mod, allowing us to have added nearly 2000 blocks since the start of the project in December 2020.
+One of our team members has developed a program that can generate blockstate files, block/item models, loot tables, recipes, and more at the press of a button. This substantially speeds up development of the mod, allowing us to have added so much since the start of the project in December 2020.
 
 To access the generator, visit [here](https://github.com/Deviouslrd/json-generator). This is a public program, and as such, use it as much as you want.
 
-## What else will we be adding/Have you added?
-
-More Dyeable things, such as:
-
-* Dyed Ice*
-* Dyed glowstone*
-* Dyed Tinted Glass*
-* Dyed redstone lamps
-
-Random one-off blocks and items, such as:
-
-* Soul Jack'O'Lanterns*
-* Storage blocks for things like charcoal, gunpowder, flint, etc
-* More random blocks we feel like adding as development continues
-* Copper Nuggets*
-* Turtle Armor to go with the turtle helmet*
-
-*: Implemented as of 0.4.1
 
 ## How many blocks are you going to add?
 
