@@ -15,14 +15,6 @@ Bricks are crafted using 4 polished blocks, granting 4 brick blocks in return.  
 
 ![Bricks Recipe](https://i.imgur.com/6bkEvOL.png)
 
-### Pillars
-Pillars are crafted using 2 polished blocks in a vertical line, giving back 2 pillars.  This is similar to the vanilla recipe for pillars
-![Pillar Recipe](https://i.imgur.com/cV1WQlt.png)
-
-### Corner Pillars
-Corner Pillars are a new block type Consistency+ is adding sometime between 0.4 and 1.0 that acts as a 6 sided pillar block with the appearance of the top of the pillar.  It is crafted the same way 6 sided log blocks are.
-
-![corner pillar recipe](https://i.imgur.com/bBIoWVy.png)
 
 ### Cut
 Cut blocks are crafted using a 2x2 arrangement of bricks, with an output of 4.  This is different than the few vanilla blocks that have cut variants.
@@ -33,6 +25,15 @@ Cut blocks are crafted using a 2x2 arrangement of bricks, with an output of 4.  
 Tiles are created using a 2x2 arrangement of cut, similar to how cut was made out of bricks.  This is slightly different than the vanilla recipe, which used bricks rather than cut.
 
 ![Tiles Recipe](https://i.imgur.com/ZAO1sta.png)
+
+### Pillars
+Pillars are crafted using 2 polished blocks in a vertical line, giving back 2 pillars.  This is similar to the vanilla recipe for pillars
+![Pillar Recipe](https://i.imgur.com/cV1WQlt.png)
+
+### Corner Pillars
+Corner Pillars are a new block type Consistency+ is adding sometime between 0.4 and 1.0 that acts as a 6 sided pillar block with the appearance of the top of the pillar.  It is crafted the same way 6 sided log blocks are.
+
+![corner pillar recipe](https://i.imgur.com/bBIoWVy.png)
 
 ### Chiseled
 The chiseled recipe differs a lot from the vanilla one, using 4 cut slabs in a 2x2 grid to create 2 chiseled blocks.
