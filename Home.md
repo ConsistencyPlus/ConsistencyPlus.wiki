@@ -21,5 +21,8 @@ Want to see a list of what block types and materials we support?  This list show
 ### [Material Set Lists](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists)
 This page has a more in depth look into which blocks we add to each set, including the vanilla blocks that already exist for that set.  Also contains set lists for upcoming additions.
 
+### [Material Set Renders](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Renders)
+This page has renders of all of the blocks in each material set, including those that have already been added and sets that will be added in upcoming updates.
+
 ### [Version History and Changelogs](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Version-History)
 Want to know more about what different updates we've had, and our plans going forward?  This list shows all major and minor updates, when they released, and what was added.
