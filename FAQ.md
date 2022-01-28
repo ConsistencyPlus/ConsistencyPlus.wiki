@@ -1,40 +1,79 @@
-## What block variants will be in the mod?
+## What is Consistency+?
 
-To see a full list of which block types and material types we cover, see [this page.](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Supported-Block-and-Material-Types)
+Consistency+ is a mod that originally aimed to fix inconsistencies in what building blocks are offered in the vanilla game, but has expanded far beyond this original goal.  Since we started, we've added multiple thousand blocks, and continue to develop the mod into the behemoth that its become.  We've slowly migrated into a mod that adds the same sets of building block types across some of the more common materials used for building, going much further beyond we had ever thought.
+
+## What block sets will be in the mod?
+
+To see a full list of which block types and material types we cover, see [this page.](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Supported-Block-and-Material-Types)  A few pages of our wiki are dedicated to listing and showing what blocks are in the mod, so if you're curious then the best way to see everything we have to offer is to give them a read!
 
 ## What versions are supported? Will you be making a Forge/Bedrock/Older version (1.12/1.8) port?
 
-As of 0.4.2 Release Candidate 1, Forge and Fabric/Quilt 1.16.5+ are supported.  
+As of 0.4, Forge and Fabric/Quilt 1.16+ are supported through the use of Architectury.  Support for 1.16 versions will likely be dropped either when 0.5 concludes or 1.19 releases.  
 
-As for other ports, the main issue lies in the sheer number of blocks that we add. Chances are that older Forge support is possible, but we aren't sure if it's worth doing so. Legacy Fabric would be easier, but whether or not the port is worth the effort is questionable. As for Bedrock, that would require so many changes that it's likely not happening.  Ports to other modloaders are not planned, and as just as unlikely
+Ports to other versions/loaders are unlikely, and unless someone else is willing to help with the port/maintain the version, will not happen anytime soon.  The main problem is the size of the mod. Because we add so much, porting to older versions, even just a few versions older, is a long and tedious process that takes too much time for what its worth.  
+
+## Do I need any other mods to run Consistency+?
+
+Depending on what loader you use, you'll need a few.
+
+For Fabric:
+* [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api)
+* [Architectury (Fabric)](https://www.curseforge.com/minecraft/mc-mods/architectury-fabric)
+
+For Forge:
+* [Stonecutter Recipe Tags](https://www.curseforge.com/minecraft/mc-mods/stonecutter-recipe-tags)
+* [Architectury (Forge)](https://www.curseforge.com/minecraft/mc-mods/architectury-forge)
+
+On Fabric, Stonecutter Recipe Tags is part of the mod, however with Forge you need to add it manually in order to have Consistency+ blocks accessible via the stonecutter.
+
+## Does Consistency+ have any form of config or settings menu?
+
+Not yet, however this is planned. When we do add a config, there are a few options we have planned.  The first of these is a way to disable stones dropping their cobbled form when mined without silk touch.  After a lot of feedback and testing, we added some new recipes in order to make this change less tedious, however we still want to give users the option to disable it without a datapack.
+
+The second idea we've had for quite some time is to allow users to enable/disable blocks/block sets they do not want to use.  How we execute this is still being planned and discussed, however it will likely just make "disabled" blocks not show up in the creative inventory, and not be obtainable in survival.
 
 ## Does Consistency+ support other mods?
 
 Not yet, although it does work with some versions of [Refabricated Slabs](https://www.curseforge.com/minecraft/mc-mods/refabricated-slabs), a mod that allows you to stack two different slabs into one block!  
 
-Our plan is for our addon system (coming sometime around 1.0) to allow mod developers to add support for Consistency+ block types/recipes through modules that can be dropped in with the base mod.
+Our plan is to develop an add-on system to allow mod developers to add support for Consistency+ block types/recipes through modules that can be dropped in with the base mod. These add-ons will also be usable as standalone mods, but will be recommended for use with Consistency+.
+The current plan for add-ons will be to have 3 types:
+1. Content Add-ons
+2. Compatibility Add-ons
+3. Extension Add-ons
+
+Content add-ons simply add more content to C+, whether that be extra sets not included in the base mod, or adding new features to fix other consistencies.
+
+Compatibility add-ons will be for compatibility with other mods.  This has 2 big purposes - Adding Consistency Plus-styled sets to modded blocks (For example, taking a modded stone like Quark's Marble and giving it missing variants), and adding new block types to the C+ lineup (For example, taking a modded block type like the circular pattern blocks from Blockus and creating versions for the C+ block sets)
+
+Extension add-ons are a wildcard, and cover whatever doesn't fit the two above categories.  They're more similar to content add-ons, but for things outside the vast scope of C+
+
+
 
 ## How do you guys add so much?
 
-One of our team members has developed a program that can generate blockstate files, block/item models, loot tables, recipes, and more at the press of a button. This substantially speeds up development of the mod, allowing us to have added so much since the start of the project in December 2020.
+Our team has a few methods of cranking out content at the pace we do (usually large bursts of content spread out over a few months).
+One of our members created a program during our early days that creates json files quickly and efficiently.  This substantially sped up creation of blockstates, item models, block models, loot tables, and more throughout the development of the mod.
 
 To access the generator, visit [here](https://github.com/Deviouslrd/json-generator). This is a public program, and as such, use it as much as you want.
+
+Recently we've been experimenting with Intellij's powerful renaming tools, plus a plugin that can batch-rename files.  Using this method, we can add entire block sets with minimal effort, and was utilized for 0.5.0 to add over 12 full new block sets in only a few weeks.
 
 
 ## How many blocks are you going to add?
 
-Too many.  We currently do not have a final count due to constant roadmap changes regarding how far we want to take the concept (Spoiler alert, we like to go overkill), so the final block count will almost certainly fluctuate often.  It will likely be upwards of 10000 including slabs, stairs, walls, and gates.
+Our final block count will be well over 10,000, assuming the game can keep up. We've had to implement many performance-saving methods along the way to cut down on file count and size, and due to constant scope and roadmap changes we don't fully know when we're gonna reach "the end" aside from maintaining C+ as Mojang continues to maintain Java.
 
-If you want to see a more in-depth list of what we have planned, check out [our project boards](https://github.com/orgs/ConsistencyPlus/projects) and the other pages in this wiki.
+If you want to see a more in-depth list of what we have planned (that we try and keep updated!), check out [our project boards](https://github.com/orgs/ConsistencyPlus/projects) and the other pages in this wiki.  If you want to drop in and talk to us directly about what we have planned, you can always reach us by [discord](https://discord.gg/VeNX7h8bAK).  
 
 ## How do I contribute?
 
-The best way to get in contact with us is through [our discord](https://discord.gg/VeNX7h8bAK).  This is how our team first gathered, and where we announce stuff/talk about the mod the most.  If you want to contribute, you can talk to us there, as we are always looking for people willing to help out, as this is a very ambitious project.  We mainly are looking for developers, translators, and people interested in testing our beta builds!
+The best way to get in contact with us is through [our discord](https://discord.gg/VeNX7h8bAK).  This is how our team first gathered, and where we announce stuff/talk about the mod the most.  If you want to contribute, you can talk to us there, as we are always looking for people willing to help out, as this is a very ambitious project.  We mainly are looking for developers, translators, artists, and people interested in testing our beta builds!
 
 Also read [Contributing.md](https://github.com/ConsistencyPlus/ConsistencyPlus/blob/master/CONTRIBUTING.md) for more information about the different ways you can contribute.
 
 ## Will the blocks have CTM (Connected Texture Mapping) support?
 
-We have teamed up with Xokz, the creator of CTM Overhaul to create an addon that support Consistency+ blocks.  You can find the pack on Curseforge [here](https://www.curseforge.com/minecraft/texture-packs/ctm-overhaul-consistency-edition)
+While C+ will not have built in CTM, we have teamed up with Xokz, the creator of CTM Overhaul to create an addon that support Consistency+ blocks.  You can find the pack on Curseforge [here](https://www.curseforge.com/minecraft/texture-packs/ctm-overhaul-consistency-edition), and we will try to keep it updated with current textures and new sets going forward.
 
-We will look into supporting more CTM formats in the future, but it is not a high priority. Currently the Optifine/McPatcher format is the only one supported, so it should work with any mod that uses that format.
+We will look into supporting more CTM formats in the future, but it is not a high priority. Currently the Optifine/McPatcher format is the only one supported, so it should work with any mod that uses that format.  If you're a resource pack developer interested in working with us to bring C+ to other CTM formats, we'd be happy to hear from you!
