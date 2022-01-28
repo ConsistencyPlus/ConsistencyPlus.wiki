@@ -117,32 +117,64 @@
 - Fixed a log error with the WAILA/WTHIT plugin
 - Other minor fixes
 
+### 0.4.2 - "Return of the Kneecaps"
+- Fixed a few issues present in 0.4.2-rc.1
+
+### 0.4.3 - "Cobble Trouble"
+- Fixed a crash that could happen with grass slabs
+- Added cobbled blocks to the main stonecutter tag of each material for QOL
+- Added a recipe to convert cobbled back into the base block via the crafting grid.  This recipe is convenient if you can't smelt or cut them, but you craft them at a 4:1 ratio, so its not as efficient.
+- Other minor fixes and changes
+
+### 0.5.0-rc.1 - "From flames and furnaces"
+- Added sets for all 8 types of copper
+- Added sets for netherrack, basalt, warped wart, and crimson wart
+- Warped Wart can now be obtained as a plant and farmed
+- Added sets for bone blocks, and a new set called withered bone
+- Withered bones drop from wither skeletons now as opposed to regular bones, and can be made into withered bone meal and black dye
+- Added brick items for all colors, as well as for crimson/warped nether bricks
+- Added netherite nuggets, and recipes to smelt down all missing tool types into the corresponding nugget type
+- Fixed advancements either not working, or every recipe granted in world start
+- Updated lang for most non-english langues 
+
 ## Planned Updates:
 
-### 0.5.0 - "BlockBlockBlockBlockBlock"
-- Block sets for Glazed terracotta
-- Potentially a Kiln block similar to blast furnaces/smokers for glazing terracotta
-- Cracked Recipes will use blast furnaces
-- Block sets for all 8 types of Copper Blocks
-- Block sets for iron and gold that undergo a transition similar to copper
-- Nether block sets, including netherrack, warped wart, crimson wart, and basalt
-- Random one-off blocks, such as bundled sugar cane, gunpowder/flint/charcoal blocks, carved melons, etc
-- More Path blocks - nylium, sand, red sand, soul sand/soil, gravel, etc
-- More Slab/stair/wall/gate sets for environment blocks - rooted dirt, coarse dirt, podzol, etc
-- B L O C K S
+### 0.5.0-rc.2 - "Fresh coat of paint"
+- Updates many of our textures for sets both old and new
+- Fixes some issues in 0.5.0-rc.1
 
-### 0.6.0 - "Untitled Block Update"
+### 0.5.0 - "Get to the Coppah!"
+- Everything from the 0.5.0 Release Candidates
+- Fix any issues present in said release candidates
+
+### 0.5.1 - "Dazed by the Glazed"
+- Add sets for all 16 vanilla colors of glazed terracotta, as well as a 17th for un-dyed terracotta
+- Potentially add a kiln block similar to blast furnaces/smokers for making them
+
+### 0.5.2 - "Pane in the Glass"
+- Add sets for all 17 colors of stained glass
+- Add sets for all 17 colors of tinted glass
+
+### 0.5.3 - "Rust in Peace"
+- Add sets for Iron that oxidize into rusted iron
+- Add sets for Gold that Oxidize into corroded gold
+- Add sets for Netherite that Oxidize into Tarnished Netherite
+
+### 0.5.4 - "The Final Call"
+- Add sets for any planned blocks that haven't been added yet
+- Add all the standalone features we've had planned
+
+### 0.6.X - "We know we're cracking terrible jokes"
 - Cracked versions of blocks for all sets
 
-### 0.7.0 - "Eat the Moss?"
+### 0.7.X - "Eat the Moss?"
 - Mossy versions of blocks for all sets
 - Any missing blocks
 - Will likely be our final major update before 1.0
 
-### 1.0 - "The Big Split"
-- Consistency+ will be split into modules; Core, Main, and Extras
-- Core will contain the code, template models, and all preliminary files for registering a new block
-- Main will contain the actual blocks and content
-- Extras will contain a subset of the blocks that we added just because we felt like it that are moreso out of the scope of C+
-- We plan on adding a config that lets you add or remove blocks, but this is just a concept at this state
-- We plan on introducing an addon/module system that allows other developers to support the C+ blocks, and vice versa.  
+### 1.0.0 - "The Big One" 
+- Will release once we've added everything we want to add
+- Will likely be the version in which we add the add-on system and config, as well as any other internal changes
+- 1.X.0 updates will be for new sets/big feature updates to keep up with Mojang
+- 1.X.Y updates will be for smaller content additions and bug fixes
+- Of course we're gonna have a big celebration, what kind of question is that?
