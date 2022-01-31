@@ -62,8 +62,8 @@
 
 [Material Set Lists](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists)
 
-[Update Roadmap](https://github.com/orgs/ConsistencyPlus/projects/2)
+[Upcoming Block sets](https://github.com/orgs/ConsistencyPlus/projects/6/views/1)
 
-[Block Planning](https://github.com/orgs/ConsistencyPlus/projects/3)
+[Other Planned Features/Add-ons](https://github.com/orgs/ConsistencyPlus/projects/7/views/1)
 
 [Version History](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Version-History)
