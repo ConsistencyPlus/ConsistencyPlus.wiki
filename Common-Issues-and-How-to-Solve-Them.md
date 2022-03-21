@@ -34,3 +34,18 @@ More Information: Don't worry - your blocks are not lost!  By placing the deprec
 Solution: If you're using Forge, you likely forgot to install Stonecutter Recipe Tags.  On Fabric, SCRT is included by default, but needs to be installed manually on Forge.
 
 More Information: 0.4.2 now uses Architectury to support Forge and Fabric using shared code and assets, but they are both different enough to cause problems.  One of these is not being able to include SCRT in the mod by default on Forge, meaning that Forge users have to manually download and add it to their mods folder.
+
+## Issue: Why isn't copper oxidizing/wax-able/scrape-able? 
+Solution: This was an issue with 0.5.0-rc.2 on Fabric.  If you're using this version, it is highly recommended to downgrade to rc.1 or upgrade to rc.3 once it releases.
+
+More Information: 0.5.0-rc.2 has a number of issues, with that being one of the larger ones.
+
+## Issue: I can't load into a world on Forge/Forge crashes when I load a world
+Solution: This is another problem with 0.5.0-rc.2.  If a minecart is placed in a loaded chunk, the game crashes.  
+
+More Information: This was another rc.2 bug that slipped into a release that is patched out in future versions.  Again, it is recommended to upgrade (or downgrade) to a version besides rc.2 if possible to avoid this and other issues.
+
+## Issue: I just fell through a build/I can walk through some blocks
+Solution: Yet another 0.5.0-rc.2 oddity causes 5 types of blocks (Carved Quartz, Carved Bone, Chiseled Bone, Bone Pillars, and Bone Corner Pillars) to lose their hitboxes.
+
+More Information: We still aren't really sure how this happened or why only these specific blocks were affected, but like the other 0.5.0-rc.2 issues, these are fixed in future versions and it is highly recommended to upgrade.
