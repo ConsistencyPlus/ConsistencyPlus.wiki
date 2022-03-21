@@ -70,7 +70,7 @@
 - Its a backport of 0.4.0 to 1.16, but without the 1.17 blocks
 - Not really much else to talk about
 - Kris get the banana
-- 0.4.0 1.16 backport was released on July 30th
+- 0.4.0 1.16 backport was released on July 30th 2021
 
 ### 0.4.1 RC1 - "1.2 Terabytes of anger"
 - So yeah adding thousands of recipes may not be the best for your game's health
@@ -116,17 +116,20 @@
 - Polished Glazed Terracotta is partially implemented, although won't be finished until 0.5
 - Fixed a log error with the WAILA/WTHIT plugin
 - Other minor fixes
+- 0.4.2-rc.1 was released on November 27th 2021
 
 ### 0.4.2 - "Return of the Kneecaps"
 - Fixed a few issues present in 0.4.2-rc.1
+- 0.4.2 was released on November 30th 2021
 
 ### 0.4.3 - "Cobble Trouble"
 - Fixed a crash that could happen with grass slabs
 - Added cobbled blocks to the main stonecutter tag of each material for QOL
 - Added a recipe to convert cobbled back into the base block via the crafting grid.  This recipe is convenient if you can't smelt or cut them, but you craft them at a 4:1 ratio, so its not as efficient.
 - Other minor fixes and changes
+- 0.4.3 was released on December 24th 2021.  Merry Christmas!
 
-### 0.5.0-rc.1 - "From flames and furnaces"
+### 0.5.0 RC1 - "From flames and furnaces"
 - Added sets for all 8 types of copper
 - Added sets for netherrack, basalt, warped wart, and crimson wart
 - Warped Wart can now be obtained as a plant and farmed
@@ -135,17 +138,33 @@
 - Added brick items for all colors, as well as for crimson/warped nether bricks
 - Added netherite nuggets, and recipes to smelt down all missing tool types into the corresponding nugget type
 - Fixed advancements either not working, or every recipe granted in world start
-- Updated lang for most non-english langues 
+- Updated lang for most non-english langues
+- 0.5.0-rc.1 was released on January 16th 2022
+
+### 0.5.0 RC2 - "Good lord what is happening in there?!"
+- Updated to 1.18.2
+- Updated many of our block set textures
+- Deprecated any leftover blocks from pre-0.4 (Dyed ice, a few random nether blocks)
+- Introduced a plethora of fun new bugs:
+> - Carved Quartz, Carved Bone, Chiseled Bone, Bone Pillar, and Bone Corner Pillar have decided they don't want hitboxes anymore
+> - Dyed Tinted Glass no longer culls or blocks light
+> - Copper can no longer be waxed or scraped
+> - Minecarts crash Forge
+> - Language settings don't exist in Developer Environments
+> - Grass slabs have culling and lighting issues when blocks are placed above them
+> - Most dyeable blocks appear as black on maps
+- Please Siuol just let me test releases before you publish them
+- 0.5.0-rc.2 was released (and quickly archived) on March 1?th 2022
 
 ## Planned Updates:
 
-### 0.5.0-rc.2 - "Fresh coat of paint"
-- Updates many of our textures for sets both old and new
-- Fixes some issues in 0.5.0-rc.1
+### 0.5.0 RC3 - "Here we go again!"
+- Fix the mistake that was RC2
+- Likely to be the final RC before 0.5.0 fully releases
 
 ### 0.5.0 - "Get to the Coppah!"
 - Everything from the 0.5.0 Release Candidates
-- Fix any issues present in said release candidates
+- Fix any final issues present in said release candidates
 
 ### 0.5.1 - "Dazed by the Glazed"
 - Add sets for all 16 vanilla colors of glazed terracotta, as well as a 17th for un-dyed terracotta
@@ -154,16 +173,32 @@
 ### 0.5.2 - "Pane in the Glass"
 - Add sets for all 17 colors of stained glass
 - Add sets for all 17 colors of tinted glass
+- Soul Glass and Soul Tinted Glass - Will have an animated texture, potentially only animating when in a certain range to a soul flame light source
+- Maybe tinted glass panes if we can figure out how to block light in quads
 
 ### 0.5.3 - "Rust in Peace"
 - Add sets for Iron that oxidize into rusted iron
 - Add sets for Gold that Oxidize into corroded gold
 - Add sets for Netherite that Oxidize into Tarnished Netherite
 
-### 0.5.4 - "The Final Call"
+### 0.5.4 - "Frogsbite"
+- Add sets for Snow, Ice, Packed Ice, and Blue Ice
+- Potentially rename blue ice to account for the deprecation of dyed ice
+- Maybe add back dyed ice, however this will lead to an extra 500~ blocks that are practically unnecessary
+- Add sets for Mud, Packed Mud, and Clay
+- Add sets for any more unseen 1.19 blocks we see fit
+
+### 0.5.5 - "The Final Call"
 - Add sets for any planned blocks that haven't been added yet
 - Add all the standalone features we've had planned
-
+> - Path blocks for The different types of sands/soul soil, nyliums, and snow
+> - "Storage" blocks for charcoal, flint, gunpowder, bamboo, and sugar cane
+> - Pressure Plates and Buttons for all sets (2 of each; base and polished)
+> - Dyed redstone lamps to go along with dyed glowstone
+> - Soul candles
+> - "Pointed" versions of all stone types similar to dripstone
+> - and more...
+ 
 ### 0.6.X - "We know we're cracking terrible jokes"
 - Cracked versions of blocks for all sets
 
