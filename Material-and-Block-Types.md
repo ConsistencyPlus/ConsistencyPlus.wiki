@@ -32,6 +32,13 @@
 * [Glass](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#glass) (all 17 colors)
 * [Tinted Glass](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#tinted-glass) (all 17 colors)
 * [Iron](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#iron), [Gold](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#gold), and Netherite (Oxidizing decoration blocks similar to copper)
+* Mud
+* Packed Mud
+* Clay
+* Snow
+* Ice
+* Packed Ice
+* Blue ice
 
 ### **The following block types are supported:**
 * [Polished](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Crafting-Guide#polished)*†
