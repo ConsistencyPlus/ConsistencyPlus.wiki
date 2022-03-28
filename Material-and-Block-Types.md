@@ -15,6 +15,11 @@
 * [Soul Sandstone](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#soul-sandstone) (New to C+)
 * [Terracotta](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#terracotta) (All 17 colors)
 * [Concrete](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#concrete) (All 16 colors)
+* [Copper](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#copper) (all 4 oxidization stages + waxed versions)
+* [Nether Bricks/Netherrack](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#netherrack)
+* [Red Nether Bricks/Crimson Wart](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#crimson-wart)
+* [Blue Nether Bricks/Warped Wart](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#warped-wart) (New to C+)
+* [Basalt](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#basalt)
 * [Obsidian](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#obsidian)
 * [Crying Obsidian](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#obsidian)
 * [Prismarine](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#prismarine)
@@ -26,13 +31,7 @@
 * [Glazed Terracotta](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#glazed-terracotta) (all 17 colors)
 * [Glass](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#glass) (all 17 colors)
 * [Tinted Glass](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#tinted-glass) (all 17 colors)
-* [Copper](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#copper) (all 4 oxidization stages + waxed versions)
-* [Iron](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#iron) and [Gold](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#gold) (Oxidizing decoration blocks similar to copper; likely but still under consideration)
-* [Nether Bricks/Netherrack](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#netherrack)
-* [Red Nether Bricks/Crimson Wart](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#crimson-wart)
-* [Blue Nether Bricks/Warped Wart](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#warped-wart) (New to C+)
-* [Basalt](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#basalt)
-* Light Prismarine (Potential counter to Dark Prismarine, still under consideration)
+* [Iron](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#iron), [Gold](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#gold), and Netherite (Oxidizing decoration blocks similar to copper)
 
 ### **The following block types are supported:**
 * [Polished](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Crafting-Guide#polished)*†
