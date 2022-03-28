@@ -235,7 +235,7 @@ Consistency+ Soul Sandstone Blocks:
 
 
 ## Dyeables
-**Note 5: Any concrete, terracotta, glass, or tinted glass based blocks will have all 17 (16 for concrete) colors.**
+**Note 5: Any dyeable block set will have 17 (16 for sets with no "undyed" variant) colors.**
 
 ### Terracotta
 
@@ -319,7 +319,7 @@ Consistency+ Tinted Glass Blocks:
 * Carved Tinted Glass
 
 ## Metals
-**Note 6: Metals can be assumed to have 4 oxidization stages, as well as a waxed form for every block.  Copper will be given a single non-oxidizing block that powers beacons to match vanilla iron and gold.**
+**Note 6: Metals can be assumed to have 4 oxidization stages, as well as a waxed form for every block.  Iron, Gold, and Netherite will oxidize once the corresponding blocks are added.**
 
 ### Copper
 
@@ -340,9 +340,9 @@ Consistency+ Copper Blocks:
 ### Iron
 
 Vanilla Iron Blocks:
+* Iron Block
 
 Consistency+ Iron Blocks:
-* Iron
 * Polished Iron
 * Smooth Iron
 * Iron Bricks
@@ -356,9 +356,9 @@ Consistency+ Iron Blocks:
 ### Gold
 
 Vanilla Gold Blocks:
+* Gold Block
 
 Consistency+ Gold Blocks:
-* Gold
 * Polished Gold
 * Smooth Gold
 * Gold Bricks
@@ -368,6 +368,22 @@ Consistency+ Gold Blocks:
 * Gold Corner Pillar
 * Chiseled Gold
 * Carved Gold
+
+### Netherite
+
+Vanilla Netherite Blocks:
+* Netherite Block
+
+Consistency+ Netherite Blocks:
+* Polished Netherite
+* Smooth Netherite
+* Netherite Bricks
+* Cut Netherite
+* Netherite Tiles
+* Netherite Pillar
+* Netherite Corner Pillar
+* Chiseled Netherite
+* Carved Netherite
 
 ## Misc Nether Materials
 
@@ -442,7 +458,7 @@ Consistency+ Basalt Blocks:
 ## Misc Other Materials
 
 ### Obsidian
-**Note 7: the "Cracked" form of all obsidian blocks is the Crying Obsidian variant. Obsidian blocks are also immovable by pistons, and Crying Obsidian Blocks emit light to match the vanilla block.**
+**Note 7: the "Cracked" form of all obsidian blocks is the Crying Obsidian variant. Obsidian blocks are also immovable by pistons, and Crying Obsidian Blocks emit light and particles to match the vanilla block.**
 
 Vanilla Obsidian Blocks:
 * Obsidian
@@ -512,7 +528,7 @@ Vanilla Purpur Blocks:
 * Purpur Tiles ("Purpur Block" in Vanilla)
 * Purpur Pillar
 
-Consistency+ Purpur Blocks
+Consistency+ Purpur Blocks:
 * Purpur
 * Polished Purpur
 * Smooth Purpur
@@ -521,3 +537,115 @@ Consistency+ Purpur Blocks
 * Purpur Corner Pillar
 * Chiseled Purpur
 * Carved Purpur
+
+### Snow
+
+Vanilla Snow Blocks:
+* Snow
+
+Consistency+ Snow Blocks:
+* Polished Snow
+* Smooth Snow
+* Snow Bricks
+* Cut Snow
+* Snow Tiles
+* Snow Pillar
+* Snow Corner Pillar
+* Chiseled Snow
+* Carved Snow
+
+### Ice
+
+Vanilla Ice Blocks:
+* Ice
+
+Consistency+ Ice Blocks:
+* Polished Ice
+* Smooth Ice
+* Ice Bricks
+* Cut Ice
+* Ice Tiles
+* Ice Pillar
+* Ice Corner Pillar
+* Chiseled Ice
+* Carved Ice
+
+### Packed Ice
+
+Vanilla Packed Ice Blocks:
+* Packed Ice
+
+Consistency+ Packed Ice Blocks:
+* Polished Packed Ice
+* Smooth Packed Ice
+* Packed Ice Bricks
+* Cut Packed Ice
+* Packed Ice Tiles
+* Packed Ice Pillar
+* Packed Ice Corner Pillar
+* Chiseled Packed Ice
+* Carved Packed Ice
+
+### Blue Ice
+
+Vanilla Blue Ice Blocks:
+* Blue Ice
+
+Consistency+ Blue Ice Blocks:
+* Polished Blue Ice
+* Smooth Blue Ice
+* Blue Ice Bricks
+* Cut Blue Ice
+* Blue Ice Tiles
+* Blue Ice Pillar
+* Blue Ice Corner Pillar
+* Chiseled Blue Ice
+* Carved Blue Ice
+
+### Clay
+
+Vanilla Ice Blocks:
+* Clay
+
+Consistency+ Clay Blocks:
+* Polished Clay
+* Smooth Clay
+* Clay Bricks
+* Cut Clay
+* Clay Tiles
+* Clay Pillar
+* Clay Corner Pillar
+* Chiseled Clay
+* Carved Clay
+
+### Mud
+
+Vanilla Mud Blocks:
+* Mud
+
+Consistency+ Mud Blocks:
+* Polished Mud
+* Smooth Mud
+* Mud Bricks
+* Cut Mud
+* Mud Tiles
+* Mud Pillar
+* Mud Corner Pillar
+* Chiseled Mud
+* Carved Mud
+
+### Packed Mud
+
+Vanilla Packed Mud Blocks:
+* Packed Mud
+* Packed Mud Bricks
+
+Consistency+ Packed Mud Blocks:
+* Polished Packed Mud
+* Smooth Packed Mud
+* Cut Packed Mud
+* Packed Mud Tiles
+* Packed Mud Pillar
+* Packed Mud Corner Pillar
+* Chiseled Packed Mud
+* Carved Packed Mud
