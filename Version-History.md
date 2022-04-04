@@ -144,6 +144,7 @@
 ### 0.5.0 RC2 - "Good lord what is happening in there?!"
 - Updated to 1.18.2
 - Updated many of our block set textures
+- The registry has been entirely rewritten for 1.18.2
 - Deprecated any leftover blocks from pre-0.4 (Dyed ice, a few random nether blocks)
 - Introduced a plethora of fun new bugs:
 > - Carved Quartz, Carved Bone, Chiseled Bone, Bone Pillar, and Bone Corner Pillar have decided they don't want hitboxes anymore
@@ -156,11 +157,17 @@
 - Please Siuol just let me test releases before you publish them
 - 0.5.0-rc.2 was released (and quickly archived) on March 1?th 2022
 
-## Planned Updates:
-
 ### 0.5.0 RC3 - "Here we go again!"
-- Fix the mistake that was RC2
-- Likely to be the final RC before 0.5.0 fully releases
+- Fixed the mistake that was RC2 and all the bugs it brought
+- Netherite Nuggets no longer burn 
+- More texture updates
+- More deprecation of old blocks
+- Known Issues:
+> - Crying Obsidian blocks no longer produce particles
+> - Some cobbled/base shapes don't use the correct sounds (netherrack/cobbled netherrack)
+- 0.5.0-rc.3 was released on April 3rd 2022
+
+## Planned Updates:
 
 ### 0.5.0 - "Get to the Coppah!"
 - Everything from the 0.5.0 Release Candidates
