@@ -411,7 +411,6 @@ Vanilla Crimson Wart Blocks:
 * Crimson Wart Bricks ("Red Nether Bricks" in Vanilla)
 
 Consistency+ Crimson Wart Blocks:
-* Cobbled Crimson Wart
 * Polished Crimson Wart
 * Smooth Crimson Wart
 * Cut Crimson Wart
@@ -427,7 +426,6 @@ Vanilla Warped Wart Blocks:
 * Warped Wart
 
 Consistency+ Warped Wart Blocks:
-* Cobbled Warped Wart
 * Polished Warped Wart
 * Smooth Warped Wart
 * Warped Wart Bricks
@@ -560,6 +558,7 @@ Vanilla Ice Blocks:
 * Ice
 
 Consistency+ Ice Blocks:
+* Cobbled Ice
 * Polished Ice
 * Smooth Ice
 * Ice Bricks
@@ -576,6 +575,7 @@ Vanilla Packed Ice Blocks:
 * Packed Ice
 
 Consistency+ Packed Ice Blocks:
+* Cobbled Packed Ice
 * Polished Packed Ice
 * Smooth Packed Ice
 * Packed Ice Bricks
@@ -592,6 +592,7 @@ Vanilla Blue Ice Blocks:
 * Blue Ice
 
 Consistency+ Blue Ice Blocks:
+* Cobbled Blue Ice
 * Polished Blue Ice
 * Smooth Blue Ice
 * Blue Ice Bricks
@@ -638,7 +639,7 @@ Consistency+ Mud Blocks:
 
 Vanilla Packed Mud Blocks:
 * Packed Mud
-* Packed Mud Bricks
+* Packed Mud Bricks ("Mud Bricks" In vanilla)
 
 Consistency+ Packed Mud Blocks:
 * Polished Packed Mud
