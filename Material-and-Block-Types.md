@@ -59,9 +59,6 @@
 ### **The following block types will be supported in future updates:**
 * Buttons
 * Pressure Plates
-* Doors (Still under consideration)
-* Trapdoors (Still under consideration)
-* Fences (Still under consideration)
 
 
 ### For a more detailed list of our blocks, and lists of other additions that we have planned, check out the following pages:
