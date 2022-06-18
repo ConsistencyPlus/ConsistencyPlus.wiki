@@ -16,218 +16,154 @@ The bottom row contains:
 - Pillar
 
 ### Stone
-![Stone](https://i.imgur.com/ZKY7ald.png)
+![Stone](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/stone.png?raw=true)
 
 ### Deepslate
-![Deepslate](https://i.imgur.com/vOTMSa2.png)
+![Deepslate](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/deepslate.png?raw=true)
 
 ### Blackstone
-![Blackstone](https://i.imgur.com/UXbfMF2.png)
+![Blackstone](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/blackstone.png?raw=true)
 
 ### Andesite
-![Andesite](https://i.imgur.com/W5bx4A6.png)
+![Andesite](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/andesite.png?raw=true)
 
 ### Diorite
-![Diorite](https://i.imgur.com/RA4yA9A.png)
+![Diorite](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/diorite.png?raw=true)
 
 ### Granite
-![Granite](https://i.imgur.com/jAsunLG.png)
+![Granite](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/granite.png?raw=true)
 
 ### Tuff
-![Tuff](https://i.imgur.com/IE6EAGj.png)
+![Tuff](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/tuff.png?raw=true)
 
 ### Calcite
-![Calcite](https://i.imgur.com/plZqU3I.png)
+![Calcite](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/calcite.png?raw=true)
 
 ### Dripstone
-![Dripstone](https://i.imgur.com/WCp48US.png)
+![Dripstone](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/dripstone.png?raw=true)
 
 ### End Stone
-![End Stone](https://i.imgur.com/hduvTbl.png)
+![End Stone](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/end_stone.png?raw=true)
 
 ### Sandstone
-![Sandstone](https://i.imgur.com/hgvF6G2.png)
+![Sandstone](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/sandstone.png?raw=true)
 
 ### Red Sandstone
-![Red Sandstone](https://i.imgur.com/2tR1Cyy.png)
+![Red Sandstone](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/red_sandstone.png?raw=true)
 
 ### Soul Sandstone
-![Soul Sandstone](https://i.imgur.com/UbyAZax.png)
+![Soul Sandstone](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/soul_sandstone.png?raw=true)
 
 ### Obsidian
-![Obsidian](https://i.imgur.com/0C7OWfa.png)
+![Obsidian](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/obsidian.png?raw=true)
 
 ### Crying Obsidian
-![Crying Obsidian](https://i.imgur.com/qSaz1Ov.png)
+![Crying Obsidian](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/crying_obsidian.png?raw=true)
 
 ### Prismarine
-![Prismarine](https://i.imgur.com/AD2nkqx.png)
+![Prismarine](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/prismarine.png?raw=true)
 
 ### Dark Prismarine
-![Dark Prismarine](https://i.imgur.com/lOCtPer.png)
+![Dark Prismarine](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/dark_prismarine.png?raw=true)
 
 ### Quartz
-![Quartz](https://i.imgur.com/zTl3nJv.png)
+![Quartz](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/quartz.png?raw=true)
 
 ### Purpur
-![Purpur](https://i.imgur.com/ZTUbXSs.png)
+![Purpur](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/purpur.png?raw=true)
 
 ### Copper
-![Copper](https://i.imgur.com/spGaUVM.png)
-![Exposed Copper](https://i.imgur.com/FWU2A8o.png)
-![Weathered Copper](https://i.imgur.com/lykfEeo.png)
-![Oxidized Copper](https://i.imgur.com/kh9pGgs.png)
-
-### Iron 
-![Iron ](https://i.imgur.com/MYUPM0o.png)
-
-[Exposed Iron Placeholder]
-
-[Weathered Iron Placeholder]
-
-![Rusted Iron ](https://i.imgur.com/mjn4K6q.png)
-### Gold
-![Gold](https://i.imgur.com/iaCfhJL.png)
-
-[Exposed Gold Placeholder]
-
-[Weathered Gold Placeholder]
-
-![Corroded Gold](https://i.imgur.com/UJuZCDB.png)
+![Copper](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/copper.png?raw=true)
+![Exposed Copper](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/exposed_copper.png?raw=true)
+![Weathered Copper](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/weathered_copper.png?raw=true)
+![Oxidized Copper](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/oxidized_copper.png?raw=true)
 
 ### Netherrack
-![Netherrack](https://i.imgur.com/Ymuy30H.png)
+![Netherrack](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/netherrack.png?raw=true)
 
 ### Crimson Wart
-![Crimson Wart](https://i.imgur.com/35CQJ7o.png)
+![Crimson Wart](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/crimson_wart.png?raw=true)
 
 ### Warped Wart
-![Warped Wart](https://i.imgur.com/jlwOMnX.png)
+![Warped Wart](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/warped_wart.png?raw=true)
 
 ### Basalt
-![Basalt](https://i.imgur.com/9kMXjd0.png)
+![Basalt](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/basalt.png?raw=true)
+
+### Snow
+![Snow](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/snow.png?raw=true)
+
+### Ice
+![Ice](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/ice.png?raw=true)
+
+### Packed Ice
+![Packed Ice](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/packed_ice.png?raw=true)
+
+### Blue Ice
+![Blue Ice](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/blue_ice.png?raw=true)
+
+### Clay
+![Clay](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/clay.png?raw=true)
+
+### Mud
+![Mud](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/mud.png?raw=true)
+
+### Packed Mud
+![Packed Mud](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/packed_mud.png?raw=true)
 
 ### Terracotta
-![Red Terracotta](https://i.imgur.com/DJocCAX.png)
-![Orange Terracotta](https://i.imgur.com/EYlV86U.png)
-![Yellow Terracotta](https://i.imgur.com/USjHwwu.png)
-![Lime Terracotta](https://i.imgur.com/v8N6iN3.png)
-![Green Terracotta](https://i.imgur.com/cYOPjIG.png)
-![Blue Terracotta](https://i.imgur.com/m9or3Dp.png)
-![Cyan Terracotta](https://i.imgur.com/XZgDkXg.png)
-![Light Blue Terracotta](https://i.imgur.com/P5e9WTV.png)
-![Purple Terracotta](https://i.imgur.com/rzjb2KX.png)
-![Magenta Terracotta](https://i.imgur.com/d8r6JiR.png)
-![Pink Terracotta](https://i.imgur.com/zMioXfJ.png)
-![White Terracotta](https://i.imgur.com/p5f8Iua.png)
-![Light Gray Terracotta](https://i.imgur.com/7Q1rNuI.png)
-![Gray Terracotta](https://i.imgur.com/Lto71C6.png)
-![Black Terracotta](https://i.imgur.com/EslNhRj.png)
-![Brown Terracotta](https://i.imgur.com/5uY5lU1.png)
-![Terracotta](https://i.imgur.com/pJRllEZ.png)
+![Red Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/red_terracotta.png?raw=true)
+![Orange Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/orange_terracotta.png?raw=true)
+![Yellow Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/yellow_terracotta.png?raw=true)
+![Lime Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/lime_terracotta.png?raw=true)
+![Green Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/green_terracotta.png?raw=true)
+![Blue Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/blue_terracotta.png?raw=true)
+![Cyan Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/cyan_terracotta.png?raw=true)
+![Light Blue Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/light_blue_terracotta.png?raw=true)
+![Purple Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/purple_terracotta.png?raw=true)
+![Magenta Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/magenta_terracotta.png?raw=true)
+![Pink Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/pink_terracotta.png?raw=true)
+![White Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/white_terracotta.png?raw=true)
+![Light Gray Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/light_gray_terracotta.png?raw=true)
+![Gray Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/gray_terracotta.png?raw=true)
+![Black Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/black_terracotta.png?raw=true)
+![Brown Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/brown_terracotta.png?raw=true)
+![Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/terracotta.png?raw=true)
 
 ### Glazed Terracotta
-![Red Glazed Terracotta](https://i.imgur.com/ABMBH0N.png)
-![Orange Glazed Terracotta](https://i.imgur.com/Bt6aKjE.png)
-![Yellow Glazed Terracotta](https://i.imgur.com/S8HVw2J.png)
-![Lime Glazed Terracotta](https://i.imgur.com/oAsOP2i.png)
-![Green Glazed Terracotta](https://i.imgur.com/syWlFX6.png)
-![Blue Glazed Terracotta](https://i.imgur.com/TPUxSbW.png)
-![Cyan Glazed Terracotta](https://i.imgur.com/bLylmwx.png)
-![Light Blue Glazed Terracotta](https://i.imgur.com/9ID0bg3.png)
-![Purple Glazed Terracotta](https://i.imgur.com/lw3VOzG.png)
-![Magenta Glazed Terracotta](https://i.imgur.com/LpCCFDB.png)
-![Pink Glazed Terracotta](https://i.imgur.com/ih62avr.png)
-![White Glazed Terracotta](https://i.imgur.com/yW5LdLK.png)
-![Light Gray Glazed Terracotta](https://i.imgur.com/808VNG5.png)
-![Gray Glazed Terracotta](https://i.imgur.com/jkob3Oh.png)
-![Black Glazed Terracotta](https://i.imgur.com/6eQs9rz.png)
-![Brown Glazed Terracotta](https://i.imgur.com/vS3xtvP.png)
-![Glazed Terracotta](https://i.imgur.com/gELMEON.png)
+![Red Glazed Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/red_glazed_terracotta.png?raw=true)
+![Orange Glazed Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/orange_glazed_terracotta.png?raw=true)
+![Yellow Glazed Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/yellow_glazed_terracotta.png?raw=true)
+![Lime Glazed Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/lime_glazed_terracotta.png?raw=true)
+![Green Glazed Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/green_glazed_terracotta.png?raw=true)
+![Blue Glazed Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/blue_glazed_terracotta.png?raw=true)
+![Cyan Glazed Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/cyan_glazed_terracotta.png?raw=true)
+![Light Glazed Blue Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/light_blue_glazed_terracotta.png?raw=true)
+![Purple Glazed Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/purple_glazed_terracotta.png?raw=true)
+![Magenta Glazed Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/magenta_glazed_terracotta.png?raw=true)
+![Pink Glazed Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/pink_glazed_terracotta.png?raw=true)
+![White Glazed Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/white_glazed_terracotta.png?raw=true)
+![Light Glazed Gray Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/light_gray_glazed_terracotta.png?raw=true)
+![Gray Glazed Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/gray_glazed_terracotta.png?raw=true)
+![Black Glazed Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/black_glazed_terracotta.png?raw=true)
+![Brown Glazed Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/brown_glazed_terracotta.png?raw=true)
+![Glazed Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/glazed_terracotta.png?raw=true)
 
 ### Concrete
-![Red Concrete](https://i.imgur.com/FW9hgIp.png)
-![Orange Concrete](https://i.imgur.com/uKjHsil.png)
-![Yellow Concrete](https://i.imgur.com/FhnjKz3.png)
-![Lime Concrete](https://i.imgur.com/GykJHjs.png)
-![Green Concrete](https://i.imgur.com/4gnN9bw.png)
-![Blue Concrete](https://i.imgur.com/xyRrHN8.png)
-![Cyan Concrete](https://i.imgur.com/AC6zOVz.png)
-![Light Blue Concrete](https://i.imgur.com/0tcWgVT.png)
-![Purple Concrete](https://i.imgur.com/t4wTY6f.png)
-![Magenta Concrete](https://i.imgur.com/En7uOJA.png)
-![Pink Concrete](https://i.imgur.com/TKavw2B.png)
-![White Concrete](https://i.imgur.com/mCeetLL.png)
-![Light Gray Concrete](https://i.imgur.com/COWv2Gb.png)
-![Gray Concrete](https://i.imgur.com/uYRtakh.png)
-![Black Concrete](https://i.imgur.com/a5QJFz7.png)
-![Brown Concrete](https://i.imgur.com/ZX2zY7c.png)
+![Red Concrete](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/red_concrete.png?raw=true)
+![Orange Concrete](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/orange_concrete.png?raw=true)
+![Yellow Concrete](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/yellow_concrete.png?raw=true)
+![Lime Concrete](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/lime_concrete.png?raw=true)
+![Green Concrete](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/green_concrete.png?raw=true)
+![Blue Concrete](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/blue_concrete.png?raw=true)
+![Cyan Concrete](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/cyan_concrete.png?raw=true)
+![Light Blue Concrete](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/light_blue_concrete.png?raw=true)
+![Purple Concrete](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/purple_concrete.png?raw=true)
+![Magenta Concrete](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/magenta_concrete.png?raw=true)
+![Pink Concrete](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/pink_concrete.png?raw=true)
+![White Concrete](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/white_concrete.png?raw=true)
+![Light Gray Concrete](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/light_gray_concrete.png?raw=true)
+![Gray Concrete](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/gray_concrete.png?raw=true)
+![Black Concrete](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/black_concrete.png?raw=true)
+![Brown Concrete](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/brown_concrete.png?raw=true)
 
-### Glass
-![Red Glass](https://i.imgur.com/7cr0xQ0.png)
-![Orange Glass](https://i.imgur.com/DfeLMXK.png)
-![Yellow Glass](https://i.imgur.com/c2TVGPW.png)
-
-[Lime Glass Placeholder]
-
-[Green Glass Placeholder]
-
-[Blue Glass Placeholder]
-
-[Cyan Glass Placeholder]
-
-[Light Blue Glass Placeholder]
-
-[Purple Glass Placeholder]
-
-[Magenta Glass Placeholder]
-
-[Pink Glass Placeholder]
-
-[White Glass Placeholder]
-
-[Light Gray Glass Placeholder]
-
-[Gray Glass Placeholder]
-
-[Black Glass Placeholder]
-
-[Brown Glass Placeholder]
-
-![Glass](https://i.imgur.com/isIQ9ER.png)
-
-### Tinted Glass
-
-[Red Tinted Glass Placeholder]
-
-[Orange Tinted Glass Placeholder]
-
-[Yellow Tinted Glass Placeholder]
-
-[Lime Tinted Glass Placeholder]
-
-[Green Tinted Glass Placeholder]
-
-[Blue Tinted Glass Placeholder]
-
-[Cyan Tinted Glass Placeholder]
-
-[Light Blue Tinted Glass Placeholder]
-
-[Purple Tinted Glass Placeholder]
-
-[Magenta Tinted Glass Placeholder]
-
-[Pink Tinted Glass Placeholder]
-
-[White Tinted Glass Placeholder]
-
-[Light Gray Tinted Glass Placeholder]
-
-[Gray Tinted Glass Placeholder]
-
-[Black Tinted Glass Placeholder]
-
-[Brown Tinted Glass Placeholder]
-
-[Tinted Glass Placeholder]
