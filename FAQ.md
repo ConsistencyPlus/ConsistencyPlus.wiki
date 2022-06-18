@@ -8,23 +8,28 @@ To see a full list of which block types and material types we cover, see [this p
 
 ## What versions are supported? Will you be making a Forge/Bedrock/Older version (1.12/1.8) port?
 
-As of 0.4, Forge and Fabric/Quilt 1.16+ are supported through the use of Architectury.  Support for 1.16 versions will likely be dropped either when 0.5 concludes or 1.19 releases.  
+As of 0.5, Forge and Fabric/Quilt 1.18+ are supported through the use of Architectury.  Support for 1.17 and below has been dropped for the time being, however we may do backports in the future.  Our focus as of 0.5 is on 1.18 and 1.19
 
-Ports to other versions/loaders are unlikely, and unless someone else is willing to help with the port/maintain the version, will not happen anytime soon.  The main problem is the size of the mod. Because we add so much, porting to older versions, even just a few versions older, is a long and tedious process that takes too much time for what its worth.  
+Ports to older versions/other loaders are unlikely, and unless someone else is willing to help with the port/maintain the version, will not happen anytime soon.  The main problem is the size of the mod. Because we add so much, porting to older versions, even just a few versions back, is a long and tedious process that takes too much time for what its worth.  
 
 ## Do I need any other mods to run Consistency+?
 
-Depending on what loader you use, you'll need a few.
+Depending on what loader you use, you may need a few.
 
 For Fabric:
-* [Fabric API](https://www.curseforge.com/minecraft/mc-mods/fabric-api)
-* [Architectury (Fabric)](https://www.curseforge.com/minecraft/mc-mods/architectury-fabric)
+* [Fabric API](https://modrinth.com/mod/fabric-api/versions)
+
+For Quilt:
+* [Quilted FAPI/QSL](https://modrinth.com/mod/qsl/versions)
 
 For Forge:
-* [Stonecutter Recipe Tags](https://www.curseforge.com/minecraft/mc-mods/stonecutter-recipe-tags)
-* [Architectury (Forge)](https://www.curseforge.com/minecraft/mc-mods/architectury-forge)
+* [Stonecutter Recipe Tags](https://modrinth.com/mod/stonecutter_recipe_tags/versions)
 
-On Fabric, Stonecutter Recipe Tags is part of the mod, however with Forge you need to add it manually in order to have Consistency+ blocks accessible via the stonecutter.
+For **All Loaders**:
+* [Architectury](https://modrinth.com/mod/architectury-api/versions)
+
+On Fabric, Stonecutter Recipe Tags is part of the mod, however with Forge you need to add it manually in order to have Consistency+ blocks accessible via the stonecutter.  All loaders will need Architectury, so make sure you download the correct version for the loader you plan on using!
+
 
 ## Does Consistency+ have any form of config or settings menu?
 
@@ -34,7 +39,7 @@ The second idea we've had for quite some time is to allow users to enable/disabl
 
 ## Does Consistency+ support other mods?
 
-Not yet, although it does work with some versions of [Refabricated Slabs](https://www.curseforge.com/minecraft/mc-mods/refabricated-slabs), a mod that allows you to stack two different slabs into one block!  
+Not yet, although it does work with some mods that extend their content to modded blocks, like mixed double slab mods such as [Refabricated Slabs](https://www.curseforge.com/minecraft/mc-mods/refabricated-slabs).  
 
 Our plan is to develop an add-on system to allow mod developers to add support for Consistency+ block types/recipes through modules that can be dropped in with the base mod. These add-ons will also be usable as standalone mods, but will be recommended for use with Consistency+.
 The current plan for add-ons will be to have 3 types:
@@ -74,6 +79,6 @@ Also read [Contributing.md](https://github.com/ConsistencyPlus/ConsistencyPlus/b
 
 ## Will the blocks have CTM (Connected Texture Mapping) support?
 
-While C+ will not have built in CTM, we have teamed up with Xokz, the creator of CTM Overhaul to create an addon that support Consistency+ blocks.  You can find the pack on Curseforge [here](https://www.curseforge.com/minecraft/texture-packs/ctm-overhaul-consistency-edition), and we will try to keep it updated with current textures and new sets going forward.
+While C+ will not have built in CTM, we have teamed up with Xokz, the creator of CTM Overhaul to create an addon that support Consistency+ blocks.  You can find the pack on Curseforge [here](https://www.curseforge.com/minecraft/texture-packs/ctm-overhaul-consistency-edition), although it is in need of updating, as many new blocks have been added, and the existing blocks have undergone many texture revisions. 
 
-We will look into supporting more CTM formats in the future, but it is not a high priority. Currently the Optifine/McPatcher format is the only one supported, so it should work with any mod that uses that format.  If you're a resource pack developer interested in working with us to bring C+ to other CTM formats, we'd be happy to hear from you!
+We will also look into supporting more CTM formats in the future, but it is not a high priority. Currently the Optifine/McPatcher format is the only one supported, so it should work with any mod that uses that format.  If you're a resource pack developer interested in working with us to bring C+ to other CTM formats, we'd be happy to hear from you!
