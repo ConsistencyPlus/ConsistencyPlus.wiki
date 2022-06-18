@@ -167,20 +167,22 @@
 > - Some cobbled/base shapes don't use the correct sounds (netherrack/cobbled netherrack)
 - 0.5.0-rc.3 was released on April 3rd 2022
 
-## Planned Updates:
-
 ### 0.5.0 - "Get to the Coppah!"
 - Everything from the 0.5.0 Release Candidates
 - Fix any final issues present in said release candidates
+- 0.5.0 was released on April 20th, 2022
 
-### 0.5.1 - "Dazed by the Glazed"
-- Add sets for all 16 vanilla colors of glazed terracotta, as well as a 17th for un-dyed terracotta
-- Potentially add a kiln block similar to blast furnaces/smokers for making them
+## Planned Updates:
 
-### 0.5.2 - "Pane in the Glass"
+### 0.5.1 - "Frogsbite"
+- Add sets for Snow, Ice, Packed Ice, and Blue Ice to 1.18 versions of 0.5.1
+- Add sets for Mud, Packed Mud, and Clay to both 1.18 and 1.19 versions
+
+### 0.5.2 - "Glazed and Glass"
 - Add sets for all 17 colors of stained glass
 - Add sets for all 17 colors of tinted glass
-- Soul Glass and Soul Tinted Glass - Will have an animated texture, potentially only animating when in a certain range to a soul flame light source
+- Add sets for all 16 vanilla colors of glazed terracotta, as well as a 17th for un-dyed terracotta
+- Add Soul Glass and Soul Tinted Glass - Will have an animated texture, potentially only animating when in a certain range to a soul flame light source
 - Maybe tinted glass panes if we can figure out how to block light in quads
 
 ### 0.5.3 - "Rust in Peace"
@@ -188,14 +190,7 @@
 - Add sets for Gold that Oxidize into corroded gold
 - Add sets for Netherite that Oxidize into Tarnished Netherite
 
-### 0.5.4 - "Frogsbite"
-- Add sets for Snow, Ice, Packed Ice, and Blue Ice
-- Potentially rename blue ice to account for the deprecation of dyed ice
-- Maybe add back dyed ice, however this will lead to an extra 500~ blocks that are practically unnecessary
-- Add sets for Mud, Packed Mud, and Clay
-- Add sets for any more unseen 1.19 blocks we see fit
-
-### 0.5.5 - "The Final Call"
+### 0.5.4 - "The Final Call"
 - Add sets for any planned blocks that haven't been added yet
 - Add all the standalone features we've had planned
 > - Path blocks for The different types of sands/soul soil, nyliums, and snow
