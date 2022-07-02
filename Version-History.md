@@ -174,9 +174,9 @@
 
 ## Planned Updates:
 
-### 0.5.1 - "Frogsbite"
-- Add sets for Snow, Ice, Packed Ice, and Blue Ice to 1.18 versions of 0.5.1
-- Add sets for Mud, Packed Mud, and Clay to both 1.18 and 1.19 versions
+### 0.5.1 - "Mountains and Marshes"
+- Add sets for Clay, Snow, Ice, Packed Ice, and Blue Ice to 1.18 and 1.19 versions of 0.5.1
+- Add sets for Mud and Packed Mud to the 1.19 version of 0.5.1
 
 ### 0.5.2 - "Glazed and Glass"
 - Add sets for all 17 colors of stained glass
