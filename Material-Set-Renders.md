@@ -90,6 +90,12 @@ The bottom row contains:
 ### Basalt
 ![Basalt](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/basalt.png?raw=true)
 
+### Bone
+![Bone](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/bone.png?raw=true)
+
+### Withered Bone
+![Withered Bone](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/withered_bone.png?raw=true)
+
 ### Snow
 ![Snow](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/snow.png?raw=true)
 
