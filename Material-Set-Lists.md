@@ -536,6 +536,38 @@ Consistency+ Purpur Blocks:
 * Chiseled Purpur
 * Carved Purpur
 
+### Bone
+
+Vanilla Bone Blocks:
+* Bone Block
+
+Consistency+ Bone Blocks:
+* Polished Bone
+* Smooth Bone
+* Bone Bricks
+* Cut Bone
+* Bone Tiles
+* Bone Pillar
+* Bone Corner Pillar
+* Chiseled Bone
+* Carved Bone
+
+### Withered Bone
+
+Vanilla Bone Blocks:
+
+Consistency+ Bone Blocks:
+* Withered Bone Block
+* Polished Withered Bone
+* Smooth Withered Bone
+* Withered Bone Bricks
+* Cut Withered Bone
+* Withered Bone Tiles
+* Withered Bone Pillar
+* Withered Bone Corner Pillar
+* Chiseled Withered Bone
+* Carved Withered Bone
+
 ### Snow
 
 Vanilla Snow Blocks:
