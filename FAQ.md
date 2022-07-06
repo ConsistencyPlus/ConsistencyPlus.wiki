@@ -1,16 +1,15 @@
 ## What is Consistency+?
 
-Consistency+ is a mod that originally aimed to fix inconsistencies in what building blocks are offered in the vanilla game, but has expanded far beyond this original goal.  Since we started, we've added multiple thousand blocks, and continue to develop the mod into the behemoth that its become.  We've slowly migrated into a mod that adds the same sets of building block types across some of the more common materials used for building, going much further beyond we had ever thought.
+Consistency+ is a mod that originally aimed to fix inconsistencies in what building blocks are offered in the vanilla game, but has expanded far beyond this original goal.  Since we started, we've added multiple thousand blocks, and continue to develop the mod into the behemoth that its become.  The current goal of the mod is to make the different block types across building block materials uniform, meaning that every material has the same set of block types.
 
 ## What block sets will be in the mod?
 
-To see a full list of which block types and material types we cover, see [this page.](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Supported-Block-and-Material-Types)  A few pages of our wiki are dedicated to listing and showing what blocks are in the mod, so if you're curious then the best way to see everything we have to offer is to give them a read!
+To see a full list of which block types and material types we cover, see [this page.](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Supported-Block-and-Material-Types)  A few pages of our wiki are dedicated to listing and showing what blocks are in the mod, so if you're curious then the best way to see everything we have to offer is to give them a read!  They are typically updated around the same time we update the mod to keep them current.
 
-## What versions are supported? Will you be making a Forge/Bedrock/Older version (1.12/1.8) port?
+## What versions are supported? Will you make ports to other loaders or versions?
 
-As of 0.5, Forge and Fabric/Quilt 1.18+ are supported through the use of Architectury.  Support for 1.17 and below has been dropped for the time being, however we may do backports in the future.  Our focus as of 0.5 is on 1.18 and 1.19
-
-Ports to older versions/other loaders are unlikely, and unless someone else is willing to help with the port/maintain the version, will not happen anytime soon.  The main problem is the size of the mod. Because we add so much, porting to older versions, even just a few versions back, is a long and tedious process that takes too much time for what its worth.  
+As of Consistency+ 0.5, Fabric, Quilt, and Forge 1.18+ are supported through the use of Architectury.  Support for 1.17 and below has been dropped, however we may do backports in the future.  Our focus after 0.5.0 is on 1.18.x and 1.19.x.
+Ports to older versions/other loaders are unlikely. Unless someone else is willing to help with the porting process and maintaining the version, will not happen anytime soon.  
 
 ## Do I need any other mods to run Consistency+?
 
@@ -33,7 +32,7 @@ On Fabric, Stonecutter Recipe Tags is part of the mod, however with Forge you ne
 
 ## Does Consistency+ have any form of config or settings menu?
 
-Not yet, however this is planned. When we do add a config, there are a few options we have planned.  The first of these is a way to disable stones dropping their cobbled form when mined without silk touch.  After a lot of feedback and testing, we added some new recipes in order to make this change less tedious, however we still want to give users the option to disable it without a datapack.
+Not yet, however this is planned. When we do add a config, there are a few options we have in mind.  The first of these is a way to disable stones dropping their cobbled form when mined without silk touch.  After a lot of feedback and testing, we added some new recipes in order to make this change less tedious, however we still want to give users the option to disable it without a datapack.
 
 The second idea we've had for quite some time is to allow users to enable/disable blocks/block sets they do not want to use.  How we execute this is still being planned and discussed, however it will likely just make "disabled" blocks not show up in the creative inventory, and not be obtainable in survival.
 
@@ -41,18 +40,17 @@ The second idea we've had for quite some time is to allow users to enable/disabl
 
 Not yet, although it does work with some mods that extend their content to modded blocks, like mixed double slab mods such as [Refabricated Slabs](https://www.curseforge.com/minecraft/mc-mods/refabricated-slabs).  
 
-Our plan is to develop an add-on system to allow mod developers to add support for Consistency+ block types/recipes through modules that can be dropped in with the base mod. These add-ons will also be usable as standalone mods, but will be recommended for use with Consistency+.
+Our plan is to develop an add-on system to allow mod developers to add support for Consistency+ block types/recipes through modules. These add-ons will also be usable as standalone mods, but will be recommended for use with Consistency+.
 The current plan for add-ons will be to have 3 types:
 1. Content Add-ons
 2. Compatibility Add-ons
 3. Extension Add-ons
 
-Content add-ons simply add more content to C+, whether that be extra sets not included in the base mod, or adding new features to fix other consistencies.
+Content add-ons simply add more content to C+, whether that be extra sets not included in the base mod, or adding new features to fix other inconsistencies.
 
-Compatibility add-ons will be for compatibility with other mods.  This has 2 big purposes - Adding Consistency Plus-styled sets to modded blocks (For example, taking a modded stone like Quark's Marble and giving it missing variants), and adding new block types to the C+ lineup (For example, taking a modded block type like the circular pattern blocks from Blockus and creating versions for the C+ block sets)
+Compatibility add-ons will be for compatibility with other mods.  This has 2 big purposes - Adding Consistency Plus-styled sets to modded blocks (For example, taking a modded stone like Quark's Marble and giving it missing variants), and adding new block types to the C+ lineup (For example, taking a modded block type like the circular pavement pattern blocks from Blockus and creating versions for the C+ block sets)
 
 Extension add-ons are a wildcard, and cover whatever doesn't fit the two above categories.  They're more similar to content add-ons, but for things outside the vast scope of C+
-
 
 
 ## How do you guys add so much?
@@ -62,12 +60,12 @@ One of our members created a program during our early days that creates json fil
 
 To access the generator, visit [here](https://github.com/Deviouslrd/json-generator). This is a public program, and as such, use it as much as you want.
 
-Recently we've been experimenting with Intellij's powerful renaming tools, plus a plugin that can batch-rename files.  Using this method, we can add entire block sets with minimal effort, and was utilized for 0.5.0 to add over 12 full new block sets in only a few weeks.
+Recently we've been experimenting with Intellij's powerful find-and-replace tools, plus a plugin that can batch-rename files.  Using this method, we can add entire block sets with minimal effort, and was utilized for 0.5.0 to add over 12 full new block sets in only a few weeks.
 
 
 ## How many blocks are you going to add?
 
-Our final block count will be well over 10,000, assuming the game can keep up. We've had to implement many performance-saving methods along the way to cut down on file count and size, and due to constant scope and roadmap changes we don't fully know when we're gonna reach "the end" aside from maintaining C+ as Mojang continues to maintain Java.
+Our final block count is currently unknown and will change a lot as we update the mod and as Mojang continues to add more content to Minecraft, however we will likely add multiple thousand more blocks, assuming the game can keep up.  
 
 If you want to see a more in-depth list of what we have planned (that we try and keep updated!), check out [our project boards](https://github.com/orgs/ConsistencyPlus/projects) and the other pages in this wiki.  If you want to drop in and talk to us directly about what we have planned, you can always reach us by [discord](https://discord.gg/VeNX7h8bAK).  
 
