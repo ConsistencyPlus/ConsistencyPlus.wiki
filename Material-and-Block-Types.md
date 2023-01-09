@@ -28,12 +28,6 @@
 * [Purpur](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#purpur)
 * [Bone](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#bone)
 * [Withered Bone](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#withered-bone)
-
-### **The following material types will be supported in future updates:**
-* [Glazed Terracotta](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#glazed-terracotta) (all 17 colors)
-* [Glass](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#glass) (all 17 colors)
-* [Tinted Glass](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#tinted-glass) (all 17 colors)
-* [Iron](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#iron), [Gold](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#gold), and Netherite (Oxidizing decoration blocks similar to copper)
 * [Mud](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#mud)
 * [Packed Mud](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#packed-mud)
 * [Clay](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#clay)
@@ -41,6 +35,13 @@
 * [Ice](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#ice)
 * [Packed Ice](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#packed-ice)
 * [Blue ice](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#blue-ice)
+
+### **The following material types will be supported in future updates:**
+* [Glazed Terracotta](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#glazed-terracotta) (all 17 colors)
+* [Glass](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#glass) (all 17 colors)
+* [Tinted Glass](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#tinted-glass) (all 17 colors)
+* [Iron](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#iron), [Gold](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Material-Set-Lists#gold), and Netherite (Oxidizing decoration blocks similar to copper)
+
 
 ### **The following block types are supported:**
 * [Polished](https://github.com/ConsistencyPlus/ConsistencyPlus/wiki/Crafting-Guide#polished)*†
