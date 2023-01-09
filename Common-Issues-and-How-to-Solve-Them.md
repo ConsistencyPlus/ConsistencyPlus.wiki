@@ -20,3 +20,13 @@ More Information: Don't worry - your blocks are not lost!  By placing the deprec
 Solution: If you're using Forge, you likely forgot to install Stonecutter Recipe Tags.  On Fabric, SCRT is included by default, but needs to be installed manually on Forge.
 
 More Information: 0.4.2 now uses Architectury to support Forge and Fabric using shared code and assets, but they are both different enough to cause problems.  One of these is not being able to include SCRT in the mod by default on Forge, meaning that Forge users have to manually download and add it to their mods folder.
+
+## Issue: Why are copper C+ blocks not oxidizing?
+Solution: This is an issue with C+ 0.5.1, which is our current version.  We're aware of the issue, and will hopefully release an update soon to address this!
+
+More Information: So apparently this has been broken for almost a year, and was the result of another fix.  I guess nobody's built with our copper blocks in so long that this remained undiscovered until recently...
+
+## Issue: Why does the stonecutter only cut one item at a time/crash the game?
+Solution: This is another 0.5.1 issue, although the crash is Quilt exclusive and has been fixed in recent commits.  As with the above section, we hope to have a fix for this out soon
+
+More Information: The stonecutter is haunted, or at least that's what Jay says.  At this point I too am a believer.
