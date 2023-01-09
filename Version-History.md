@@ -172,11 +172,12 @@
 - Fix any final issues present in said release candidates
 - 0.5.0 was released on April 20th, 2022
 
-## Planned Updates:
-
 ### 0.5.1 - "Mountains and Marshes"
-- Add sets for Clay, Snow, Ice, Packed Ice, and Blue Ice to 1.18 and 1.19 versions of 0.5.1
-- Add sets for Mud and Packed Mud to the 1.19 version of 0.5.1
+- Added sets for Clay, Snow, Ice, Packed Ice, and Blue Ice to 1.18 and 1.19 versions of 0.5.1
+- Added sets for Mud and Packed Mud to the 1.19 version of 0.5.1
+- 0.5.1 was released on August 7th, 2022 (1.18) and September 6th, 2022 (1.19.2)
+
+## Planned Updates:
 
 ### 0.5.2 - "Glazed and Glass"
 - Add sets for all 17 colors of stained glass
