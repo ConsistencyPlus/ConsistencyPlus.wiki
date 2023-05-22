@@ -61,6 +61,23 @@ Consistency+ Blackstone Blocks:
 * Blackstone Pillar
 * Blackstone Corner Pillar
 
+### Gilded Blackstone
+
+Vanilla Gilded Blackstone Blocks:
+* Gilded Blackstone
+
+Consistency+ Gilded Blackstone Blocks:
+* Cobbled Gilded Blackstone
+* Polished Gilded Blackstone
+* Smooth Gilded Blackstone
+* Gilded Blackstone Bricks
+* Cut Gilded Blackstone
+* Gilded Blackstone Tiles
+* Chiseled Gilded Blackstone
+* Carved Gilded Blackstone
+* Gilded Blackstone Pillar
+* Gilded Blackstone Corner Pillar
+
 ### Andesite
 
 Vanilla Andesite Blocks:
@@ -235,7 +252,7 @@ Consistency+ Soul Sandstone Blocks:
 
 
 ## Dyeables
-**Note 5: Any dyeable block set will have 17 (16 for sets with no "undyed" variant) colors.**
+**Note 5: Any dyeable block set will have 17 colors.**
 
 ### Terracotta
 
@@ -456,7 +473,7 @@ Consistency+ Basalt Blocks:
 ## Misc Other Materials
 
 ### Obsidian
-**Note 7: the "Cracked" form of all obsidian blocks is the Crying Obsidian variant. Obsidian blocks are also immovable by pistons, and Crying Obsidian Blocks emit light and particles to match the vanilla block.**
+**Note 7: the "Cracked" form of all obsidian blocks is the Crying Obsidian variant.**
 
 Vanilla Obsidian Blocks:
 * Obsidian
@@ -682,3 +699,52 @@ Consistency+ Packed Mud Blocks:
 * Packed Mud Corner Pillar
 * Chiseled Packed Mud
 * Carved Packed Mud
+
+### Flint
+
+Vanilla Flint Blocks:
+
+
+Consistency+ Flint Blocks:
+* Flint Block
+* Polished Flint
+* Smooth Flint
+* Flint Bricks
+* Cut Flint
+* Flint Tiles
+* Flint Pillar
+* Flint Corner Pillar
+* Chiseled Flint
+* Carved Flint
+
+### Glowstone
+
+Vanilla Flint Blocks:
+* Glowstone
+
+Consistency+ Glowstone Blocks:
+* Polished Glowstone
+* Smooth Glowstone
+* Glowstone Bricks
+* Cut Glowstone
+* Glowstone Tiles
+* Glowstone Pillar
+* Glowstone Corner Pillar
+* Chiseled Glowstone
+* Carved Glowstone
+
+### Bedrock
+
+Vanilla Bedrock Blocks:
+* Bedrock 
+
+Consistency+ Bedrock Blocks:
+* Polished Bedrock 
+* Smooth Bedrock 
+* Bedrock Bricks
+* Cut Bedrock 
+* Bedrock Tiles
+* Bedrock Pillar
+* Bedrock Corner Pillar
+* Chiseled Bedrock 
+* Carved Bedrock 
