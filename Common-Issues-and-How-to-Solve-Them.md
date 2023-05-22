@@ -14,7 +14,7 @@ More Information: 0.4.1-rc.1 introduces a library made by one of our team member
 ## Issue: What are the "deprecated" blocks, and why do I have some in my inventory now?
 Solution: Sometimes, we'll refactor or remove some of our older blocks to use item IDs that were more consistent to our current naming scheme/the vanilla names.  By doing so, we had to deprecate a lot of blocks with the old IDs.
 
-More Information: Don't worry - your blocks are not lost!  By placing the deprecated blocks, you can convert them to the new versions.  Deprecated blocks that have already been placed may still need to be converted, however this should not be an issue if you are playing a version released after 0.3.  We will be completely removing all of the deprecated blocks at some point, so make sure you've used them by then.  We'll let users know well in advance before we remove them, though.
+More Information: Don't worry - your blocks are not lost!  By placing the deprecated blocks, you can convert them to the new versions.  Deprecated blocks that have already been placed may still need to be converted, however this should not be an issue if you are playing a version released after 0.3.  As of 0.5.2, all deprecated blocks are removed, so if you still happen to be using a world from before 0.3, make sure you fix any deprecated blocks you do not want to lose.
 
 ## Issue: Why aren't Consistency+ blocks craftable in the stonecutter anymore?
 Solution: If you're using Forge, you likely forgot to install Stonecutter Recipe Tags.  On Fabric, SCRT is included by default, but needs to be installed manually on Forge.
