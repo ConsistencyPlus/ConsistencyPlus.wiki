@@ -1,7 +1,5 @@
 # This page tracks Consistency+ Versions and what they added, so you can quickly check to see what was added when.  
 
-## Released Updates:
-
 ### 0.1.0 - "The Beginning"
 - This was the first publicly released version of Consistency+
 - 105 blocks were added for materials such as Stone, Blackstone, End Stone, Purpur, and a few other misc categories
@@ -177,42 +175,17 @@
 - Added sets for Mud and Packed Mud to the 1.19 version of 0.5.1
 - 0.5.1 was released on August 7th, 2022 (1.18) and September 6th, 2022 (1.19.2)
 
-## Planned Updates:
+### 0.5.2-rc.1 - "It's about time.. again."
+- Updated to 1.19.2, 1.19.3, and 1.19.4
+- Redid the registry again.
+- Added sets for 17 colors of Glazed Terracotta.
+- Added sets for undyed Concrete, Gilded Blackstone, Glowstone, Flint, and Bedrock (Creative Only)
+- Added a Patchouli Guidebook.
+- Moved our vanilla lang changes to a built in resource pack.
+- Removed all of the deprecated, joke, and debug blocks.
+- SCRT is now built in on Forge
+- Most Non-English translations have been updated.
+- Fixed a handful of bugs.
 
-### 0.5.2 - "Glazed and Glass"
-- Add sets for all 17 colors of stained glass
-- Add sets for all 17 colors of tinted glass
-- Add sets for all 16 vanilla colors of glazed terracotta, as well as a 17th for un-dyed terracotta
-- Add Soul Glass and Soul Tinted Glass - Will have an animated texture, potentially only animating when in a certain range to a soul flame light source
-- Maybe tinted glass panes if we can figure out how to block light in quads
 
-### 0.5.3 - "Rust in Peace"
-- Add sets for Iron that oxidize into rusted iron
-- Add sets for Gold that Oxidize into corroded gold
-- Add sets for Netherite that Oxidize into Tarnished Netherite
-
-### 0.5.4 - "The Final Call"
-- Add sets for any planned blocks that haven't been added yet
-- Add all the standalone features we've had planned
-> - Path blocks for The different types of sands/soul soil, nyliums, and snow
-> - "Storage" blocks for charcoal, flint, gunpowder, bamboo, and sugar cane
-> - Pressure Plates and Buttons for all sets (2 of each; base and polished)
-> - Dyed redstone lamps to go along with dyed glowstone
-> - Soul candles
-> - "Pointed" versions of all stone types similar to dripstone
-> - and more...
  
-### 0.6.X - "We know we're cracking terrible jokes"
-- Cracked versions of blocks for all sets
-
-### 0.7.X - "Eat the Moss?"
-- Mossy versions of blocks for all sets
-- Any missing blocks
-- Will likely be our final major update before 1.0
-
-### 1.0.0 - "The Big One" 
-- Will release once we've added everything we want to add
-- Will likely be the version in which we add the add-on system and config, as well as any other internal changes
-- 1.X.0 updates will be for new sets/big feature updates to keep up with Mojang
-- 1.X.Y updates will be for smaller content additions and bug fixes
-- Of course we're gonna have a big celebration, what kind of question is that?
