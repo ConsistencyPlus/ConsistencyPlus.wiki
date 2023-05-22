@@ -51,10 +51,8 @@ Carved blocks are created by putting 4 chiseled blocks into a 2x2 pattern, yield
 ### Cobbled
 For the materials that are stone-like, mining the base block will now drop a cobbled form of that material.  Smelting the cobbled block in a furnace will restore it to the base block just like how cobblestone and cobbled deepslate work.  Cobbled blocks can be used in a stonecutter, but can only be cut into the other forms of that block, such as stairs, slabs, walls, and gates.
 
-### Cracked/Mossy
-Nearly all Consistency+ blocks will have cracked and/or mossy variants by the time 1.0 releases.  The recipe for these currently remains the same as vanilla, although 1.0 will change cracked to use a blast furnace rather than a regular one.
-
-![cracked/mossy recipe](https://i.imgur.com/1h2L5Ag.png)
+### Material conversions
+Some materials, like clay, usually smelt into a separate material when put in a furnace.  In Consistency+, all of these conversion recipes (clay -> terracotta, terracotta -> glazed terracotta, etc) have been moved to use the blast furnace instead.
 
 ### Gates
 Gates are a new block Consistency+ adds, which are basically a fence gate but for all materials.  This is crafted using walls and full blocks of the desired block, and gates can be crafted from nearly any block, regardless of what form it is in.
