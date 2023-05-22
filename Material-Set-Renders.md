@@ -24,6 +24,9 @@ The bottom row contains:
 ### Blackstone
 ![Blackstone](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/blackstone.png?raw=true)
 
+### Gilded Blackstone
+![Blackstone](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/gilded_blackstone.png?raw=true)
+
 ### Andesite
 ![Andesite](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/andesite.png?raw=true)
 
@@ -117,6 +120,15 @@ The bottom row contains:
 ### Packed Mud
 ![Packed Mud](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/packed_mud.png?raw=true)
 
+### Flint
+![Flint](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/flint.png?raw=true)
+
+### Glowstone
+![Glowstone](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/glowstone.png?raw=true)
+
+### Bedrock
+![Bedrock](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/bedrock.png?raw=true)
+
 ### Terracotta
 ![Red Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/red_terracotta.png?raw=true)
 ![Orange Terracotta](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/orange_terracotta.png?raw=true)
@@ -172,4 +184,5 @@ The bottom row contains:
 ![Gray Concrete](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/gray_concrete.png?raw=true)
 ![Black Concrete](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/black_concrete.png?raw=true)
 ![Brown Concrete](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/brown_concrete.png?raw=true)
+![Concrete](https://github.com/ConsistencyPlus/Other-Assets/blob/main/renders/concrete.png?raw=true)
 
