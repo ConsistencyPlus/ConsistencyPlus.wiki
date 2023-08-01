@@ -81,7 +81,7 @@
 - Fixes stonecutters not working in multiplayer unless you join a singleplayer world first
 - Added Cobbled Blocks for most vanilla stone-like blocks
 - Added Corner Pillars
-- Added Copper Nuggers
+- Added Copper Nuggets
 - Added Netherite Horse Armor
 - Added Dyed tinted glass
 - Added Dyed bundles (command only, available in 16 colors)
@@ -136,7 +136,7 @@
 - Added brick items for all colors, as well as for crimson/warped nether bricks
 - Added netherite nuggets, and recipes to smelt down all missing tool types into the corresponding nugget type
 - Fixed advancements either not working, or every recipe granted in world start
-- Updated lang for most non-english langues
+- Updated lang for most non-English languages
 - 0.5.0-rc.1 was released on January 16th 2022
 
 ### 0.5.0 RC2 - "Good lord what is happening in there?!"
